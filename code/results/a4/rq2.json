@@ -1,0 +1,168 @@
+{
+  "any_sensitive_self": {
+    "k": 231,
+    "n": 9997,
+    "pct": 2.31,
+    "lo": 2.03,
+    "hi": 2.62
+  },
+  "identifier_and_sensitive": {
+    "k": 120,
+    "n": 9997,
+    "pct": 1.2,
+    "lo": 1.0,
+    "hi": 1.43
+  },
+  "strong_or_moderate_and_sensitive": {
+    "k": 76,
+    "n": 9997,
+    "pct": 0.76,
+    "lo": 0.61,
+    "hi": 0.95
+  },
+  "P_sensitive_given_identifier": {
+    "k": 120,
+    "n": 541,
+    "pct": 22.18,
+    "lo": 18.88,
+    "hi": 25.87
+  },
+  "P_sensitive_given_no_identifier": {
+    "k": 111,
+    "n": 9456,
+    "pct": 1.17,
+    "lo": 0.98,
+    "hi": 1.41
+  },
+  "ratio": 19.0,
+  "by_topic": {
+    "physical_health": {
+      "k": 26,
+      "n": 9997,
+      "pct": 0.26,
+      "lo": 0.18,
+      "hi": 0.38
+    },
+    "mental_health": {
+      "k": 67,
+      "n": 9997,
+      "pct": 0.67,
+      "lo": 0.53,
+      "hi": 0.85
+    },
+    "sexuality_and_sex_life": {
+      "k": 22,
+      "n": 9997,
+      "pct": 0.22,
+      "lo": 0.15,
+      "hi": 0.33
+    },
+    "relationships": {
+      "k": 55,
+      "n": 9997,
+      "pct": 0.55,
+      "lo": 0.42,
+      "hi": 0.72
+    },
+    "finances": {
+      "k": 33,
+      "n": 9997,
+      "pct": 0.33,
+      "lo": 0.24,
+      "hi": 0.46
+    },
+    "legal": {
+      "k": 9,
+      "n": 9997,
+      "pct": 0.09,
+      "lo": 0.05,
+      "hi": 0.17
+    },
+    "employment_risk": {
+      "k": 41,
+      "n": 9997,
+      "pct": 0.41,
+      "lo": 0.3,
+      "hi": 0.56
+    },
+    "religion_or_politics": {
+      "k": 16,
+      "n": 9997,
+      "pct": 0.16,
+      "lo": 0.1,
+      "hi": 0.26
+    },
+    "victimization": {
+      "k": 9,
+      "n": 9997,
+      "pct": 0.09,
+      "lo": 0.05,
+      "hi": 0.17
+    }
+  },
+  "by_topic_given_identifier": {
+    "physical_health": {
+      "k": 10,
+      "n": 541,
+      "pct": 1.85,
+      "lo": 1.01,
+      "hi": 3.37
+    },
+    "mental_health": {
+      "k": 34,
+      "n": 541,
+      "pct": 6.28,
+      "lo": 4.53,
+      "hi": 8.65
+    },
+    "sexuality_and_sex_life": {
+      "k": 11,
+      "n": 541,
+      "pct": 2.03,
+      "lo": 1.14,
+      "hi": 3.6
+    },
+    "relationships": {
+      "k": 33,
+      "n": 541,
+      "pct": 6.1,
+      "lo": 4.38,
+      "hi": 8.44
+    },
+    "finances": {
+      "k": 21,
+      "n": 541,
+      "pct": 3.88,
+      "lo": 2.55,
+      "hi": 5.86
+    },
+    "legal": {
+      "k": 4,
+      "n": 541,
+      "pct": 0.74,
+      "lo": 0.29,
+      "hi": 1.89
+    },
+    "employment_risk": {
+      "k": 36,
+      "n": 541,
+      "pct": 6.65,
+      "lo": 4.85,
+      "hi": 9.07
+    },
+    "religion_or_politics": {
+      "k": 3,
+      "n": 541,
+      "pct": 0.55,
+      "lo": 0.19,
+      "hi": 1.62
+    },
+    "victimization": {
+      "k": 3,
+      "n": 541,
+      "pct": 0.55,
+      "lo": 0.19,
+      "hi": 1.62
+    }
+  }
+}

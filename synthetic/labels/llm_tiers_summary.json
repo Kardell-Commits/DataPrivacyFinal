@@ -1,0 +1,89 @@
+{
+  "conversations": 363,
+  "failed": 0,
+  "tier_self": {
+    "moderate": 35.26,
+    "strong": 34.99,
+    "weak": 27.27,
+    "none": 2.48
+  },
+  "tier_self_k2": {
+    "moderate": 45.18,
+    "strong": 34.99,
+    "weak": 17.36,
+    "none": 2.48
+  },
+  "tier_self_k4": {
+    "weak": 41.32,
+    "strong": 34.99,
+    "moderate": 21.21,
+    "none": 2.48
+  },
+  "tier_self_inclow": {
+    "strong": 35.81,
+    "moderate": 34.71,
+    "weak": 27.0,
+    "none": 2.48
+  },
+  "tier_third_party": {
+    "none": 98.07,
+    "weak": 1.38,
+    "strong": 0.55
+  },
+  "context": {
+    "real_personal": 98.9,
+    "professional_task": 1.1
+  },
+  "task_type": {
+    "writing_professional": 61.71,
+    "information_lookup": 12.12,
+    "writing_personal": 11.02,
+    "advice_personal": 10.19,
+    "coding": 3.31,
+    "academic_homework": 0.83,
+    "business_or_marketing": 0.83
+  },
+  "pct_sensitive_self_any": 27.55,
+  "sensitive_self_by_topic": {
+    "physical_health": 1.1,
+    "mental_health": 11.02,
+    "sexuality_and_sex_life": 0.0,
+    "relationships": 6.61,
+    "finances": 3.31,
+    "legal": 1.38,
+    "employment_risk": 8.26,
+    "religion_or_politics": 0.55,
+    "victimization": 0.0
+  },
+  "pct_identifier_and_sensitive_self": 27.27,
+  "pct_strong_or_moderate_and_sensitive_self": 20.11,
+  "identifier_categories_self_pct": {
+    "age": 5.23,
+    "birth_date": 1.38,
+    "city_or_town": 48.48,
+    "credential": 0.0,
+    "demographic": 5.51,
+    "distinctive_event": 2.48,
+    "education_detail": 9.09,
+    "email": 1.93,
+    "employer": 21.76,
+    "family_detail": 12.12,
+    "financial_account": 0.28,
+    "full_name": 16.8,
+    "government_id": 0.28,
+    "job_title": 35.81,
+    "life_event_date": 8.82,
+    "online_profile": 8.82,
+    "organization_membership": 6.61,
+    "other_unique_id": 0.0,
+    "partial_name": 0.55,
+    "pasted_document": 27.82,
+    "phone": 3.31,
+    "project_or_product": 1.38,
+    "school": 18.46,
+    "specific_role": 0.83,
+    "state_or_region": 31.4,
+    "street_address": 7.16,
+    "zip_code": 11.57
+  }
+}

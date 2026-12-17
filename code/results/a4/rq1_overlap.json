@@ -1,0 +1,29 @@
+{
+  "Names": {
+    "llm_self_and_presidio": 94,
+    "llm_self_not_presidio": 28,
+    "presidio_not_llm_self": 4071,
+    "llm_self_and_release_redacted": 9,
+    "release_redacted_total": 38,
+    "llm_self_total": 122,
+    "presidio_total": 4165
+  },
+  "Emails": {
+    "llm_self_and_presidio": 14,
+    "llm_self_not_presidio": 27,
+    "presidio_not_llm_self": 48,
+    "llm_self_and_release_redacted": 10,
+    "release_redacted_total": 41,
+    "llm_self_total": 41,
+    "presidio_total": 62
+  },
+  "Phones (Presidio score >= 0.5)": {
+    "llm_self_and_presidio": 9,
+    "llm_self_not_presidio": 22,
+    "presidio_not_llm_self": 182,
+    "llm_self_and_release_redacted": 3,
+    "release_redacted_total": 20,
+    "llm_self_total": 31,
+    "presidio_total": 191
+  }
+}

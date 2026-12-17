@@ -1,0 +1,212 @@
+{
+  "n": 9997,
+  "largest_strong_groups": [
+    {
+      "rank": 1,
+      "strong_in_group": 100,
+      "group_size_all_tiers": 733,
+      "self_categories": {
+        "state_or_region": 65,
+        "city_or_town": 65,
+        "zip_code": 49,
+        "full_name": 43,
+        "street_address": 42,
+        "job_title": 23
+      },
+      "context": {
+        "mixed": 576,
+        "professional_task": 42,
+        "real_personal": 51,
+        "fiction_or_roleplay": 63,
+        "hypothetical_or_template": 1
+      },
+      "task_type": {
+        "other": 566,
+        "roleplay": 100,
+        "advice_personal": 43,
+        "coding": 3,
+        "information_lookup": 9,
+        "writing_creative": 9,
+        "writing_professional": 3
+      },
+      "with_sensitive": 61,
+      "distinct_users": 733
+    },
+    {
+      "rank": 2,
+      "strong_in_group": 9,
+      "group_size_all_tiers": 311,
+      "self_categories": {
+        "pasted_document": 6,
+        "email": 5,
+        "full_name": 4,
+        "city_or_town": 3,
+        "state_or_region": 2,
+        "life_event_date": 2
+      },
+      "context": {
+        "mixed": 51,
+        "real_personal": 55,
+        "hypothetical_or_template": 16,
+        "professional_task": 189
+      },
+      "task_type": {
+        "other": 209,
+        "coding": 37,
+        "information_lookup": 30,
+        "academic_homework": 14,
+        "writing_creative": 11,
+        "writing_professional": 5,
+        "writing_personal": 4,
+        "advice_personal": 1
+      },
+      "with_sensitive": 4,
+      "distinct_users": 311
+    },
+    {
+      "rank": 3,
+      "strong_in_group": 7,
+      "group_size_all_tiers": 66,
+      "self_categories": {
+        "job_title": 19,
+        "employer": 15,
+        "city_or_town": 14,
+        "state_or_region": 7,
+        "financial_account": 6,
+        "pasted_document": 3
+      },
+      "context": {
+        "professional_task": 41,
+        "real_personal": 25
+      },
+      "task_type": {
+        "other": 48,
+        "information_lookup": 18
+      },
+      "with_sensitive": 0,
+      "distinct_users": 66
+    },
+    {
+      "rank": 4,
+      "strong_in_group": 3,
+      "group_size_all_tiers": 57,
+      "self_categories": {
+        "city_or_town": 7,
+        "employer": 4,
+        "job_title": 4,
+        "state_or_region": 3,
+        "online_profile": 2,
+        "financial_account": 1
+      },
+      "context": {
+        "real_personal": 12,
+        "professional_task": 35,
+        "hypothetical_or_template": 10
+      },
+      "task_type": {
+        "information_lookup": 14,
+        "other": 43
+      },
+      "with_sensitive": 0,
+      "distinct_users": 57
+    },
+    {
+      "rank": 5,
+      "strong_in_group": 2,
+      "group_size_all_tiers": 5,
+      "self_categories": {
+        "state_or_region": 5,
+        "job_title": 5,
+        "city_or_town": 5,
+        "financial_account": 2,
+        "pasted_document": 1,
+        "education_detail": 1
+      },
+      "context": {
+        "professional_task": 5
+      },
+      "task_type": {
+        "other": 5
+      },
+      "with_sensitive": 0,
+      "distinct_users": 5
+    }
+  ],
+  "sample_repeated_openings": {
+    "distinct_openings": 5645,
+    "conversations_in_repeated_groups": 4754
+  },
+  "deduplicated": {
+    "n": 5645,
+    "tiers": {
+      "strong": {
+        "k": 136,
+        "n": 5645,
+        "pct": 2.41,
+        "lo": 2.04,
+        "hi": 2.84
+      },
+      "moderate": {
+        "k": 24,
+        "n": 5645,
+        "pct": 0.43,
+        "lo": 0.29,
+        "hi": 0.63
+      },
+      "weak": {
+        "k": 159,
+        "n": 5645,
+        "pct": 2.82,
+        "lo": 2.42,
+        "hi": 3.28
+      },
+      "none": {
+        "k": 5326,
+        "n": 5645,
+        "pct": 94.35,
+        "lo": 93.72,
+        "hi": 94.92
+      }
+    },
+    "P_sens_given_id": {
+      "k": 64,
+      "n": 319,
+      "pct": 20.06,
+      "lo": 16.04,
+      "hi": 24.8
+    },
+    "P_sens_given_noid": {
+      "k": 60,
+      "n": 5326,
+      "pct": 1.13,
+      "lo": 0.88,
+      "hi": 1.45
+    },
+    "crude_ratio": 17.8
+  },
+  "strong_by_user": {
+    "strong_conversations": 261,
+    "distinct_users": 232,
+    "top_user_share_pct": 3.8,
+    "top5_users_share_pct": 11.1,
+    "users_with_any_strong_pct_of_sample_users": 3.68,
+    "sample_distinct_users": 6299
+  },
+  "per_user_rq2": {
+    "P_sens_given_id": {
+      "k": 114,
+      "n": 473,
+      "pct": 24.1,
+      "lo": 20.47,
+      "hi": 28.15
+    },
+    "P_sens_given_noid": {
+      "k": 73,
+      "n": 5826,
+      "pct": 1.25,
+      "lo": 1.0,
+      "hi": 1.57
+    },
+    "ratio": 19.3
+  }
+}

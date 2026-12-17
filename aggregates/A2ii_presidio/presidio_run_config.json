@@ -1,0 +1,43 @@
+{
+  "spacy_model": "en_core_web_trf",
+  "spacy_version": "3.8.18",
+  "spacy_model_version": "3.8.0",
+  "presidio_analyzer_version": "2.2.366",
+  "gpu": true,
+  "entities_used": [
+    "PHONE_NUMBER",
+    "CREDIT_CARD",
+    "CRYPTO",
+    "EMAIL_ADDRESS",
+    "IBAN_CODE",
+    "IP_ADDRESS",
+    "PERSON",
+    "MEDICAL_LICENSE",
+    "US_BANK_NUMBER",
+    "US_DRIVER_LICENSE",
+    "US_PASSPORT",
+    "US_SSN",
+    "US_ITIN",
+    "UK_NHS",
+    "NRP",
+    "LOCATION",
+    "DATE_TIME",
+    "URL"
+  ],
+  "entities_unavailable": [
+    "ES_NIF",
+    "IT_FISCAL_CODE",
+    "IT_DRIVER_LICENSE",
+    "IT_VAT_CODE",
+    "IT_PASSPORT",
+    "IT_IDENTITY_CARD",
+    "SG_NRIC_FIN",
+    "AU_TFN",
+    "AU_MEDICARE"
+  ],
+  "score_threshold": 0.0,
+  "turns": "user only",
+  "max_chars_per_piece": 20000,
+  "sample_file": "us_english_sample_seed42.parquet",
+  "conversations": 10000
+}

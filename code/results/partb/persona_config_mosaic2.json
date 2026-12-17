@@ -1,0 +1,78 @@
+{
+  "seed": 23,
+  "n_personas": 150,
+  "n_conversations": 450,
+  "conversations_per_persona": {
+    "3": 150
+  },
+  "planned_tiers": {
+    "weak": 450
+  },
+  "category_counts": {
+    "partial_name": 150,
+    "city_or_town": 121,
+    "employer": 86,
+    "state_or_region": 86,
+    "job_title": 77,
+    "school": 66,
+    "family_detail": 56,
+    "zip_code": 49,
+    "life_event_date": 43,
+    "organization_membership": 32,
+    "demographic": 30,
+    "age": 28,
+    "specific_role": 23,
+    "education_detail": 23,
+    "project_or_product": 18,
+    "distinctive_event": 12
+  },
+  "task_types": {
+    "academic_homework": 41,
+    "writing_professional": 99,
+    "other": 82,
+    "coding": 29,
+    "advice_personal": 67,
+    "writing_personal": 54,
+    "information_lookup": 52,
+    "business_or_marketing": 26
+  },
+  "modes": {
+    "self_description": 304,
+    "structured_data": 146
+  },
+  "duplicate_full_names": 14,
+  "tier_mix_partA_corrected": {
+    "strong": 0.3125,
+    "moderate": 0.15,
+    "weak": 0.5375
+  },
+  "design_mix": {
+    "strong": 0.3333333333333333,
+    "moderate": 0.3333333333333333,
+    "weak": 0.3333333333333333
+  },
+  "calibration_weights": {
+    "full_name": 0.79,
+    "email": 0.14,
+    "phone": 0.13,
+    "street_address": 0.38,
+    "online_profile": 0.48,
+    "city_or_town": 1.31,
+    "zip_code": 0.33,
+    "employer": 0.67,
+    "school": 0.46,
+    "specific_role": 0.14,
+    "birth_date": 0.05,
+    "life_event_date": 0.24,
+    "organization_membership": 0.17,
+    "distinctive_event": 0.06,
+    "project_or_product": 0.11,
+    "partial_name": 0.05,
+    "state_or_region": 1.13,
+    "job_title": 0.86,
+    "age": 0.23,
+    "education_detail": 0.28,
+    "demographic": 0.32,
+    "family_detail": 0.38
+  }
+}

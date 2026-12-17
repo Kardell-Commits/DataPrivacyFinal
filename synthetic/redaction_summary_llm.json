@@ -1,0 +1,10 @@
+{
+  "llm": {
+    "model": "Qwen/Qwen3-32B",
+    "conversations": 363,
+    "turns": 542,
+    "turns_failed_closed": 0,
+    "changed_pct": 93.7,
+    "user_words_kept_pct": 94.7
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "dry_run": false,
+  "conversations": 150,
+  "ok": 149,
+  "tries_hist": {
+    "1": 138,
+    "2": 9,
+    "3": 3
+  },
+  "missing_by_category": {
+    "age": 1
+  },
+  "leaks_by_field": {}
+}

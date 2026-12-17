@@ -1,0 +1,752 @@
+[
+  {
+    "id": "P0059-C1",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0147-C2",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0137-C2",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0027-C2",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0083-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0150-C1",
+    "tier": "moderate",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0109-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0154-C4",
+    "tier": "moderate",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0147-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0017-C1",
+    "tier": "moderate",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0184-C2",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0009-C1",
+    "tier": "moderate",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0183-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0065-C1",
+    "tier": "moderate",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0138-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0057-C1",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0046-C1",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0170-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0191-C1",
+    "tier": "moderate",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0164-C2",
+    "tier": "moderate",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0162-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0089-C2",
+    "tier": "moderate",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0036-C1",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0164-C1",
+    "tier": "moderate",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0152-C3",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0124-C2",
+    "tier": "moderate",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0088-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0173-C1",
+    "tier": "moderate",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0179-C1",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0037-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0012-C4",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0074-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0011-C2",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0066-C1",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0181-C1",
+    "tier": "moderate",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0180-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0095-C4",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0153-C1",
+    "tier": "moderate",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0082-C4",
+    "tier": "moderate",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0089-C3",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0067-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0056-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0139-C3",
+    "tier": "moderate",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0097-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0040-C3",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0014-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0011-C1",
+    "tier": "moderate",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0107-C1",
+    "tier": "moderate",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0059-C2",
+    "tier": "moderate",
+    "task_type": "other"
+  },
+  {
+    "id": "P0023-C2",
+    "tier": "moderate",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0055-C3",
+    "tier": "strong",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0131-C1",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0076-C2",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0162-C2",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0114-C2",
+    "tier": "strong",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0177-C4",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0062-C1",
+    "tier": "strong",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0072-C2",
+    "tier": "strong",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0095-C2",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0176-C1",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0069-C1",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0104-C1",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0067-C2",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0100-C1",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0104-C2",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0072-C1",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0177-C1",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0048-C1",
+    "tier": "strong",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0066-C4",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0132-C2",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0003-C3",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0058-C2",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0110-C3",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0129-C1",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0143-C1",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0025-C2",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0158-C2",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0064-C1",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0102-C3",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0178-C1",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0103-C4",
+    "tier": "strong",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0014-C2",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0124-C1",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0044-C2",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0115-C1",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0153-C2",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0058-C1",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0058-C3",
+    "tier": "strong",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0022-C2",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0010-C1",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0088-C3",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0169-C2",
+    "tier": "strong",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0012-C3",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0187-C2",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0122-C2",
+    "tier": "strong",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0182-C1",
+    "tier": "strong",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0025-C1",
+    "tier": "strong",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0003-C1",
+    "tier": "strong",
+    "task_type": "other"
+  },
+  {
+    "id": "P0059-C3",
+    "tier": "strong",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0074-C2",
+    "tier": "strong",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0160-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0052-C2",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0023-C1",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0194-C2",
+    "tier": "weak",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0083-C2",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0145-C1",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0121-C1",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0075-C2",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0115-C3",
+    "tier": "weak",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0169-C1",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0184-C1",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0060-C1",
+    "tier": "weak",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0104-C3",
+    "tier": "weak",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0196-C1",
+    "tier": "weak",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0006-C1",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0066-C3",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0001-C1",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0021-C2",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0025-C4",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0123-C1",
+    "tier": "weak",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0110-C2",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0179-C2",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0043-C2",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0086-C1",
+    "tier": "weak",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0064-C2",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0128-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0055-C1",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0035-C1",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0144-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0015-C1",
+    "tier": "weak",
+    "task_type": "business_or_marketing"
+  },
+  {
+    "id": "P0077-C2",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0073-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0081-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0032-C1",
+    "tier": "weak",
+    "task_type": "information_lookup"
+  },
+  {
+    "id": "P0193-C2",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0151-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0094-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0105-C1",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0083-C3",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0135-C1",
+    "tier": "weak",
+    "task_type": "other"
+  },
+  {
+    "id": "P0168-C1",
+    "tier": "weak",
+    "task_type": "coding"
+  },
+  {
+    "id": "P0141-C1",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0116-C1",
+    "tier": "weak",
+    "task_type": "advice_personal"
+  },
+  {
+    "id": "P0189-C1",
+    "tier": "weak",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0132-C3",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0188-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0056-C2",
+    "tier": "weak",
+    "task_type": "writing_personal"
+  },
+  {
+    "id": "P0090-C1",
+    "tier": "weak",
+    "task_type": "academic_homework"
+  },
+  {
+    "id": "P0134-C1",
+    "tier": "weak",
+    "task_type": "writing_professional"
+  },
+  {
+    "id": "P0182-C2",
+    "tier": "weak",
+    "task_type": "writing_personal"
+  }
+]

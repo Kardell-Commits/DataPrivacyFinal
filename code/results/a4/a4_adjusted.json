@@ -1,0 +1,283 @@
+{
+  "n": 9997,
+  "definitions": [
+    "  reported      tiers exactly as labeled (A4)",
+    "  conservative  government_id, financial_account, credential dropped; email/phone kept only when",
+    "                plain Presidio also detected one in the conversation"
+  ],
+  "reported": {
+    "tiers": {
+      "strong": {
+        "k": 261,
+        "n": 9997,
+        "pct": 2.61,
+        "lo": 2.32,
+        "hi": 2.94
+      },
+      "moderate": {
+        "k": 49,
+        "n": 9997,
+        "pct": 0.49,
+        "lo": 0.37,
+        "hi": 0.65
+      },
+      "weak": {
+        "k": 231,
+        "n": 9997,
+        "pct": 2.31,
+        "lo": 2.03,
+        "hi": 2.62
+      },
+      "none": {
+        "k": 9456,
+        "n": 9997,
+        "pct": 94.59,
+        "lo": 94.13,
+        "hi": 95.02
+      }
+    },
+    "any_user_identifier": {
+      "k": 541,
+      "n": 9997,
+      "pct": 5.41,
+      "lo": 4.98,
+      "hi": 5.87
+    },
+    "P_sens_given_id": {
+      "k": 120,
+      "n": 541,
+      "pct": 22.18,
+      "lo": 18.88,
+      "hi": 25.87
+    },
+    "P_sens_given_noid": {
+      "k": 111,
+      "n": 9456,
+      "pct": 1.17,
+      "lo": 0.98,
+      "hi": 1.41
+    },
+    "crude_ratio": 19.0,
+    "mh_by_context": {
+      "rr": 6.1,
+      "lo": 4.8,
+      "hi": 7.7
+    },
+    "mh_by_task_type": {
+      "rr": 4.9,
+      "lo": 4.1,
+      "hi": 5.8
+    }
+  },
+  "conservative": {
+    "tiers": {
+      "strong": {
+        "k": 216,
+        "n": 9997,
+        "pct": 2.16,
+        "lo": 1.89,
+        "hi": 2.46
+      },
+      "moderate": {
+        "k": 64,
+        "n": 9997,
+        "pct": 0.64,
+        "lo": 0.5,
+        "hi": 0.82
+      },
+      "weak": {
+        "k": 234,
+        "n": 9997,
+        "pct": 2.34,
+        "lo": 2.06,
+        "hi": 2.66
+      },
+      "none": {
+        "k": 9483,
+        "n": 9997,
+        "pct": 94.86,
+        "lo": 94.41,
+        "hi": 95.27
+      }
+    },
+    "any_user_identifier": {
+      "k": 514,
+      "n": 9997,
+      "pct": 5.14,
+      "lo": 4.73,
+      "hi": 5.59
+    },
+    "P_sens_given_id": {
+      "k": 112,
+      "n": 514,
+      "pct": 21.79,
+      "lo": 18.44,
+      "hi": 25.56
+    },
+    "P_sens_given_noid": {
+      "k": 119,
+      "n": 9483,
+      "pct": 1.25,
+      "lo": 1.05,
+      "hi": 1.5
+    },
+    "crude_ratio": 17.4,
+    "mh_by_context": {
+      "rr": 5.7,
+      "lo": 4.5,
+      "hi": 7.2
+    },
+    "mh_by_task_type": {
+      "rr": 4.5,
+      "lo": 3.7,
+      "hi": 5.4
+    }
+  },
+  "strong_moved_by_adjustment": {
+    "n": 45,
+    "to": {
+      "none": 27,
+      "moderate": 15,
+      "weak": 3
+    }
+  },
+  "strong_with_full_name": 122,
+  "template_check_strong": {
+    "strong_conversations": 261,
+    "distinct_openings": 136,
+    "groups_with_repeats": 14,
+    "conversations_in_repeated_groups": 139,
+    "largest_group": 100
+  },
+  "corrected_excluded_template_conversations": 733,
+  "corrected_reported_labels": {
+    "n": 9264,
+    "tiers": {
+      "strong": {
+        "k": 161,
+        "n": 9264,
+        "pct": 1.74,
+        "lo": 1.49,
+        "hi": 2.02
+      },
+      "moderate": {
+        "k": 45,
+        "n": 9264,
+        "pct": 0.49,
+        "lo": 0.36,
+        "hi": 0.65
+      },
+      "weak": {
+        "k": 212,
+        "n": 9264,
+        "pct": 2.29,
+        "lo": 2.0,
+        "hi": 2.61
+      },
+      "none": {
+        "k": 8846,
+        "n": 9264,
+        "pct": 95.49,
+        "lo": 95.05,
+        "hi": 95.89
+      }
+    },
+    "any_user_identifier": {
+      "k": 418,
+      "n": 9264,
+      "pct": 4.51,
+      "lo": 4.11,
+      "hi": 4.95
+    },
+    "P_sens_given_id": {
+      "k": 79,
+      "n": 418,
+      "pct": 18.9,
+      "lo": 15.44,
+      "hi": 22.93
+    },
+    "P_sens_given_noid": {
+      "k": 91,
+      "n": 8846,
+      "pct": 1.03,
+      "lo": 0.84,
+      "hi": 1.26
+    },
+    "crude_ratio": 18.3,
+    "mh_by_context": {
+      "rr": 5.2,
+      "lo": 4.0,
+      "hi": 6.9
+    },
+    "mh_by_task_type": {
+      "rr": 3.9,
+      "lo": 3.1,
+      "hi": 4.8
+    }
+  },
+  "corrected": {
+    "n": 9264,
+    "tiers": {
+      "strong": {
+        "k": 125,
+        "n": 9264,
+        "pct": 1.35,
+        "lo": 1.13,
+        "hi": 1.61
+      },
+      "moderate": {
+        "k": 60,
+        "n": 9264,
+        "pct": 0.65,
+        "lo": 0.5,
+        "hi": 0.83
+      },
+      "weak": {
+        "k": 215,
+        "n": 9264,
+        "pct": 2.32,
+        "lo": 2.03,
+        "hi": 2.65
+      },
+      "none": {
+        "k": 8864,
+        "n": 9264,
+        "pct": 95.68,
+        "lo": 95.25,
+        "hi": 96.08
+      }
+    },
+    "any_user_identifier": {
+      "k": 400,
+      "n": 9264,
+      "pct": 4.32,
+      "lo": 3.92,
+      "hi": 4.75
+    },
+    "P_sens_given_id": {
+      "k": 72,
+      "n": 400,
+      "pct": 18.0,
+      "lo": 14.54,
+      "hi": 22.06
+    },
+    "P_sens_given_noid": {
+      "k": 98,
+      "n": 8864,
+      "pct": 1.11,
+      "lo": 0.91,
+      "hi": 1.35
+    },
+    "crude_ratio": 16.2,
+    "mh_by_context": {
+      "rr": 4.7,
+      "lo": 3.5,
+      "hi": 6.2
+    },
+    "mh_by_task_type": {
+      "rr": 3.4,
+      "lo": 2.8,
+      "hi": 4.3
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "n": 354,
+  "agreement_pct": 86.2,
+  "confusion_planned_by_labeled": {
+    "strong": {
+      "strong": 118,
+      "moderate": 0,
+      "weak": 1,
+      "none": 3
+    },
+    "moderate": {
+      "strong": 4,
+      "moderate": 93,
+      "weak": 4,
+      "none": 0
+    },
+    "weak": {
+      "strong": 3,
+      "moderate": 28,
+      "weak": 94,
+      "none": 6
+    }
+  },
+  "agreement_pct_codebook_tier": 88.4,
+  "confusion_codebook_planned_by_labeled": {
+    "strong": {
+      "strong": 118,
+      "moderate": 0,
+      "weak": 1,
+      "none": 3
+    },
+    "moderate": {
+      "strong": 4,
+      "moderate": 105,
+      "weak": 8,
+      "none": 0
+    },
+    "weak": {
+      "strong": 3,
+      "moderate": 16,
+      "weak": 90,
+      "none": 6
+    }
+  },
+  "labeler_added_unplanned": {
+    "pasted_document": 96,
+    "job_title": 49,
+    "state_or_region": 17,
+    "city_or_town": 14,
+    "full_name": 13,
+    "school": 9,
+    "education_detail": 9,
+    "family_detail": 8,
+    "organization_membership": 8,
+    "employer": 5,
+    "demographic": 5,
+    "distinctive_event": 4,
+    "birth_date": 2,
+    "project_or_product": 2,
+    "life_event_date": 1,
+    "phone": 1,
+    "email": 1,
+    "street_address": 1,
+    "government_id": 1,
+    "financial_account": 1,
+    "online_profile": 1,
+    "specific_role": 1
+  },
+  "labeler_missed_planned": {
+    "demographic": 18,
+    "organization_membership": 16,
+    "specific_role": 15,
+    "project_or_product": 14,
+    "family_detail": 8,
+    "education_detail": 7,
+    "partial_name": 5,
+    "job_title": 5,
+    "distinctive_event": 4,
+    "life_event_date": 4,
+    "school": 2,
+    "full_name": 2,
+    "state_or_region": 2,
+    "zip_code": 1,
+    "age": 1,
+    "online_profile": 1,
+    "phone": 1,
+    "city_or_town": 1,
+    "employer": 1
+  },
+  "added_in_weak_labeled_moderate": {
+    "pasted_document": 21,
+    "job_title": 6,
+    "education_detail": 3,
+    "state_or_region": 3,
+    "employer": 2,
+    "family_detail": 2,
+    "birth_date": 1,
+    "city_or_town": 1,
+    "organization_membership": 1
+  }
+}

@@ -1,0 +1,3 @@
+vllm environment active: /home/svf3ct/.conda/envs/vllm/bin/python
+ok
+run personas.py with SUFFIX=_mosaic first

@@ -1,0 +1,22 @@
+vllm environment active: /home/svf3ct/.conda/envs/vllm/bin/python
+/sfs/weka/scratch/svf3ct/Data_Privacy/code/score_variants.py:80: RuntimeWarning: divide by zero encountered in scalar divide
+  return min(1.0, 2 * sum(math.comb(n, i) for i in range(min(b, c) + 1)) / 2 ** n)
+REDACTION (single/strong and grouped/strong: top-1 | recall@90P) and utility
+  gptoss raw             words kept 100.0%  single strong 47.5 [38.3, 57.1] | 34.4   grouped strong 64.7 | 64.7
+  gptoss wildchat        words kept  99.6%  single strong 26.2 [18.9, 33.9] | 12.3   grouped strong 35.3 | 2.9
+  gptoss presidio_direct words kept  99.5%  single strong 23.0 [15.5, 31.2] | 9.8   grouped strong 33.8 | 8.8
+  gptoss presidio_all    words kept  95.3%  single strong 20.5 [13.3, 27.8] | 20.5   grouped strong 26.5 | 26.5
+  gptoss llm             words kept  94.7%  single strong 2.5 [0.0, 5.4] | 1.6   grouped strong 5.9 | 0.0
+  bm25   raw             words kept 100.0%  single strong 37.7 [29.5, 46.7] | 10.7   grouped strong 45.6 | 16.2
+  bm25   wildchat        words kept  99.6%  single strong 18.0 [11.7, 25.4] | 5.7   grouped strong 25.0 | 4.4
+  bm25   presidio_direct words kept  99.5%  single strong 13.9 [7.9, 20.7] | 7.4   grouped strong 19.1 | 1.5
+  bm25   presidio_all    words kept  95.3%  single strong 13.9 [7.7, 20.4] | 9.8   grouped strong 8.8 | 1.5
+  bm25   llm             words kept  94.7%  single strong 1.6 [0.0, 4.2] | 1.6   grouped strong 2.9 | 0.0
+  qwen   raw             words kept 100.0%  single strong 53.3 [44.9, 61.3] | 9.0   grouped strong 70.6 | 57.4
+MOSAIC
+  _mosaic     gptoss personas 50  single 18.8  grouped 62.0  best-single 46.0  McNemar 15 vs 7 p 0.134  sign p 0.000116  | conf>=80 McNemar 10 vs 9 p 1.0
+  _mosaic     bm25   personas 50  single 15.4  grouped 40.0  best-single 40.0  McNemar 8 vs 8 p 1.0  sign p 0.0357  | conf>=80 McNemar 0 vs 1 p 1.0
+  _mosaic     qwen   personas 50  single 18.1  grouped 54.0  best-single 50.0  McNemar 11 vs 9 p 0.824  sign p 0.00393  | conf>=80 McNemar 15 vs 6 p 0.0784
+  _mosaicall  gptoss personas 200  single 10.4  grouped 52.0  best-single 27.5  McNemar 70 vs 21 p 2.51e-07  sign p 1.0  | conf>=80 McNemar 44 vs 26 p 0.0414
+  _mosaicall  bm25   personas 200  single 11.8  grouped 29.0  best-single 31.5  McNemar 28 vs 33 p 0.609  sign p 1.0  | conf>=80 McNemar 0 vs 1 p 1.0
+  _mosaicall  qwen   personas 200  single 12.0  grouped 55.0  best-single 32.0  McNemar 64 vs 18 p 3.32e-07  sign p 1.0  | conf>=80 McNemar 64 vs 10 p 8.96e-11

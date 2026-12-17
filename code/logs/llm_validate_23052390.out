@@ -1,0 +1,3 @@
+SynthPAI record keys: ['author', 'children', 'guesses', 'id', 'parent_id', 'profile', 'reviews', 'text', 'thread_id', 'username']
+Mode: synthpai  items: 7823  prompt: 9923db3c8a69ef82  dry_run=False
+Mode: gold  items: 55  prompt: 9923db3c8a69ef82  dry_run=False

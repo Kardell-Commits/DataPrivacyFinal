@@ -1,0 +1,21 @@
+{
+  "codebook_version": "1.4",
+  "prompt_fingerprint": "53711eb205c4983c",
+  "model": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "vllm_version": "0.33.0",
+  "dry_run": false,
+  "temperature": 0.0,
+  "max_model_len": 16384,
+  "piece_tokens": 10000,
+  "max_pieces": 8,
+  "max_output_tokens": 1024,
+  "gen_max_items": 40,
+  "turns": "user only",
+  "structured_output": "label_schema.json (guided JSON)",
+  "conversations": 363,
+  "failed": 0,
+  "split_into_pieces": 0,
+  "truncated": 0,
+  "sample_file": "conversations.parquet"
+}

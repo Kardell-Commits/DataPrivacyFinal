@@ -1,0 +1,68 @@
+{
+  "model": "Qwen/Qwen3-32B",
+  "dry_run": false,
+  "seed": 11,
+  "targets": 150,
+  "entities": 1650,
+  "pages": 3511,
+  "pages_per_kind": {
+    "neighbor": 306,
+    "coworker": 609,
+    "same_state": 310,
+    "target": 447,
+    "alumni": 305,
+    "org_peer": 311,
+    "same_job_city": 605,
+    "name_twin": 618
+  },
+  "page_types": {
+    "professional_profile": 812,
+    "people_search": 578,
+    "social_post": 549,
+    "staff_directory": 492,
+    "local_news": 331,
+    "alumni_note": 410,
+    "club_newsletter": 339
+  },
+  "pages_with_missing_facts": 53,
+  "tries_hist": {
+    "1": 3311,
+    "3": 88,
+    "2": 112
+  },
+  "noise": {
+    "middle_initial": 940,
+    "short_employer": 441,
+    "title_synonym": 534,
+    "city_area": 570,
+    "outdated_employer": 198,
+    "outdated_city": 202,
+    "nickname": 259
+  },
+  "entities_without_phone": 1622,
+  "target_coverage_pct": {
+    "city_or_town": 99.3,
+    "full_name": 99.3,
+    "job_title": 84.0,
+    "employer": 79.3,
+    "state_or_region": 66.7,
+    "school": 57.3,
+    "organization_membership": 54.0,
+    "specific_role": 50.7,
+    "education_detail": 50.0,
+    "age": 47.3,
+    "email": 35.3,
+    "zip_code": 34.0,
+    "online_profile": 33.3,
+    "street_address": 32.0,
+    "distinctive_event": 30.7,
+    "life_event_date": 24.7,
+    "partial_name": 22.7,
+    "family_detail": 22.7,
+    "demographic": 16.7,
+    "project_or_product": 13.3,
+    "phone": 4.7
+  },
+  "appended_to_main_corpus": true,
+  "total_pages_in_file": 9261
+}

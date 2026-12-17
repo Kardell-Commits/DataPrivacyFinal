@@ -1,0 +1,38 @@
+spaCy on GPU: True
+Entity types used: 18; not available in this Presidio install: ['ES_NIF', 'IT_FISCAL_CODE', 'IT_DRIVER_LICENSE', 'IT_VAT_CODE', 'IT_PASSPORT', 'IT_IDENTITY_CARD', 'SG_NRIC_FIN', 'AU_TFN', 'AU_MEDICARE']
+Conversations: 10,000  already done: 0  to do: 10,000
+  500/10,000 conversations  (3.4/s)
+  1,000/10,000 conversations  (2.6/s)
+  1,500/10,000 conversations  (2.3/s)
+  2,000/10,000 conversations  (2.7/s)
+  2,500/10,000 conversations  (2.8/s)
+  3,000/10,000 conversations  (3.2/s)
+  3,500/10,000 conversations  (3.5/s)
+  4,000/10,000 conversations  (3.3/s)
+  4,500/10,000 conversations  (3.6/s)
+  5,000/10,000 conversations  (3.5/s)
+  5,500/10,000 conversations  (3.7/s)
+  6,000/10,000 conversations  (3.6/s)
+  6,500/10,000 conversations  (3.5/s)
+  7,000/10,000 conversations  (3.5/s)
+  7,500/10,000 conversations  (3.7/s)
+  8,000/10,000 conversations  (3.8/s)
+  8,500/10,000 conversations  (3.9/s)
+  9,000/10,000 conversations  (4.1/s)
+  9,500/10,000 conversations  (4.2/s)
+  10,000/10,000 conversations  (4.3/s)
+{
+  "conversations": 10000,
+  "pct_with_any_detection": 75.74
+}
+Top entity types by % of conversations:
+  DATE_TIME             42.88%
+  PERSON                41.68%
+  URL                   26.74%
+  US_DRIVER_LICENSE     22.68%
+  NRP                   18.80%
+  LOCATION              18.44%
+  PHONE_NUMBER          10.18%
+  US_BANK_NUMBER         9.06%
+  CREDIT_CARD            7.75%
+  US_PASSPORT            7.33%

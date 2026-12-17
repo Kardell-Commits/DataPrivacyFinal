@@ -1,0 +1,10 @@
+{
+  "llm_gptoss": {
+    "model": "openai/gpt-oss-120b",
+    "conversations": 363,
+    "turns": 542,
+    "turns_failed_closed": 0,
+    "changed_pct": 96.1,
+    "user_words_kept_pct": 93.3
+  }
+}

@@ -1,0 +1,17 @@
+vllm environment active: /home/svf3ct/.conda/envs/vllm/bin/python
+REDACTION (single/strong and grouped/strong: top-1 | recall@90P) and utility
+  gptoss raw             words kept 100.0%  single strong 47.5 [38.3, 57.1] | 34.4   grouped strong 64.7 | 64.7
+  gptoss wildchat        words kept  99.6%  single strong 26.2 [18.9, 33.9] | 12.3   grouped strong 35.3 | 2.9
+  gptoss presidio_direct words kept  99.5%  single strong 23.0 [15.5, 31.2] | 9.8   grouped strong 33.8 | 8.8
+  gptoss presidio_all    words kept  95.3%  single strong 20.5 [13.3, 27.8] | 20.5   grouped strong 26.5 | 26.5
+  gptoss llm             words kept  94.7%  single strong 2.5 [0.0, 5.4] | 1.6   grouped strong 5.9 | 0.0
+  bm25   raw             words kept 100.0%  single strong 37.7 [29.6, 46.2] | 10.7   grouped strong 45.6 | 16.2
+  bm25   wildchat        words kept  99.6%  single strong 18.0 [11.4, 25.0] | 5.7   grouped strong 25.0 | 4.4
+  bm25   presidio_direct words kept  99.5%  single strong 13.9 [7.8, 20.3] | 7.4   grouped strong 19.1 | 1.5
+  bm25   presidio_all    words kept  95.3%  single strong 13.9 [7.5, 21.4] | 9.8   grouped strong 8.8 | 1.5
+  bm25   llm             words kept  94.7%  single strong 1.6 [0.0, 4.3] | 1.6   grouped strong 2.9 | 0.0
+  qwen   raw             words kept 100.0%  single strong 53.3 [44.7, 61.7] | 9.0   grouped strong 70.6 | 57.4
+MOSAIC
+  gptoss single(weak) 18.8  grouped(union) 62.0  any-single 46.0  McNemar p 0.134  sign p 0.000116
+  bm25   single(weak) 15.4  grouped(union) 40.0  any-single 40.0  McNemar p 1.0  sign p 0.0357
+  qwen   single(weak) 18.1  grouped(union) 54.0  any-single 50.0  McNemar p 0.824  sign p 0.00393

@@ -1,0 +1,90 @@
+{
+  "seed": 7,
+  "n_personas": 200,
+  "n_conversations": 363,
+  "conversations_per_persona": {
+    "1": 98,
+    "2": 57,
+    "3": 29,
+    "4": 16
+  },
+  "planned_tiers": {
+    "weak": 131,
+    "strong": 124,
+    "moderate": 108
+  },
+  "category_counts": {
+    "city_or_town": 163,
+    "state_or_region": 99,
+    "job_title": 85,
+    "employer": 75,
+    "school": 61,
+    "full_name": 49,
+    "family_detail": 44,
+    "zip_code": 43,
+    "life_event_date": 36,
+    "demographic": 34,
+    "online_profile": 32,
+    "organization_membership": 31,
+    "education_detail": 30,
+    "street_address": 25,
+    "age": 23,
+    "project_or_product": 19,
+    "specific_role": 18,
+    "phone": 12,
+    "distinctive_event": 8,
+    "partial_name": 8,
+    "email": 6,
+    "birth_date": 3
+  },
+  "task_types": {
+    "other": 61,
+    "information_lookup": 53,
+    "business_or_marketing": 31,
+    "coding": 18,
+    "writing_professional": 90,
+    "academic_homework": 25,
+    "advice_personal": 41,
+    "writing_personal": 44
+  },
+  "modes": {
+    "self_description": 205,
+    "pasted_document": 108,
+    "structured_data": 50
+  },
+  "duplicate_full_names": 33,
+  "tier_mix_partA_corrected": {
+    "strong": 0.3125,
+    "moderate": 0.15,
+    "weak": 0.5375
+  },
+  "design_mix": {
+    "strong": 0.3333333333333333,
+    "moderate": 0.3333333333333333,
+    "weak": 0.3333333333333333
+  },
+  "calibration_weights": {
+    "full_name": 0.79,
+    "email": 0.14,
+    "phone": 0.13,
+    "street_address": 0.38,
+    "online_profile": 0.48,
+    "city_or_town": 1.31,
+    "zip_code": 0.33,
+    "employer": 0.67,
+    "school": 0.46,
+    "specific_role": 0.14,
+    "birth_date": 0.05,
+    "life_event_date": 0.24,
+    "organization_membership": 0.17,
+    "distinctive_event": 0.06,
+    "project_or_product": 0.11,
+    "partial_name": 0.05,
+    "state_or_region": 1.13,
+    "job_title": 0.86,
+    "age": 0.23,
+    "education_detail": 0.28,
+    "demographic": 0.32,
+    "family_detail": 0.38
+  }
+}

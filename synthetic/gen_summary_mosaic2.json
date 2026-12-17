@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "dry_run": false,
+  "conversations": 450,
+  "ok": 445,
+  "tries_hist": {
+    "1": 410,
+    "2": 31,
+    "3": 9
+  },
+  "missing_by_category": {
+    "job_title": 1,
+    "partial_name": 3,
+    "school": 1
+  },
+  "leaks_by_field": {
+    "city_or_town": 1
+  }
+}

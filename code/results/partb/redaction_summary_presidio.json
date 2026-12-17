@@ -1,0 +1,38 @@
+{
+  "wildchat": {
+    "conversations": 363,
+    "changed_pct": 17.6,
+    "user_words_kept_pct": 99.6,
+    "spans_replaced_by_type": {
+      "PERSON": 49,
+      "PHONE_NUMBER": 8,
+      "EMAIL_ADDRESS": 7
+    }
+  },
+  "presidio_direct": {
+    "conversations": 363,
+    "changed_pct": 22.9,
+    "user_words_kept_pct": 99.5,
+    "spans_replaced_by_type": {
+      "PERSON": 78,
+      "URL": 15,
+      "PHONE_NUMBER": 12,
+      "EMAIL_ADDRESS": 7
+    }
+  },
+  "presidio_all": {
+    "conversations": 363,
+    "changed_pct": 93.4,
+    "user_words_kept_pct": 95.3,
+    "spans_replaced_by_type": {
+      "LOCATION": 346,
+      "DATE_TIME": 292,
+      "ORGANIZATION": 286,
+      "PERSON": 78,
+      "NRP": 16,
+      "URL": 15,
+      "PHONE_NUMBER": 12,
+      "EMAIL_ADDRESS": 7
+    }
+  }
+}

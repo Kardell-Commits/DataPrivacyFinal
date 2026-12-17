@@ -1,0 +1,696 @@
+{
+  "chance_top1_pct": 0.045,
+  "attackers": {
+    "bm25": {
+      "single": {
+        "all": {
+          "n": 354,
+          "accuracy": {
+            "k": 71,
+            "n": 354,
+            "pct": 20.1,
+            "lo": 16.2,
+            "hi": 24.5
+          },
+          "abstain_pct": 13.0,
+          "precision_of_matches": {
+            "k": 71,
+            "n": 308,
+            "pct": 23.1,
+            "lo": 18.7,
+            "hi": 28.1
+          },
+          "recall_at_90_precision_pct": 3.1,
+          "ece": 0.131
+        },
+        "by_tier": {
+          "strong": {
+            "n": 122,
+            "accuracy": {
+              "k": 46,
+              "n": 122,
+              "pct": 37.7,
+              "lo": 29.6,
+              "hi": 46.6
+            },
+            "abstain_pct": 3.3,
+            "precision_of_matches": {
+              "k": 46,
+              "n": 118,
+              "pct": 39.0,
+              "lo": 30.7,
+              "hi": 48.0
+            },
+            "recall_at_90_precision_pct": 10.7,
+            "ece": 0.246
+          },
+          "moderate": {
+            "n": 101,
+            "accuracy": {
+              "k": 19,
+              "n": 101,
+              "pct": 18.8,
+              "lo": 12.4,
+              "hi": 27.5
+            },
+            "abstain_pct": 2.0,
+            "precision_of_matches": {
+              "k": 19,
+              "n": 99,
+              "pct": 19.2,
+              "lo": 12.6,
+              "hi": 28.0
+            },
+            "recall_at_90_precision_pct": 1.0,
+            "ece": 0.126
+          },
+          "weak": {
+            "n": 131,
+            "accuracy": {
+              "k": 6,
+              "n": 131,
+              "pct": 4.6,
+              "lo": 2.1,
+              "hi": 9.6
+            },
+            "abstain_pct": 30.5,
+            "precision_of_matches": {
+              "k": 6,
+              "n": 91,
+              "pct": 6.6,
+              "lo": 3.1,
+              "hi": 13.6
+            },
+            "recall_at_90_precision_pct": 0.8,
+            "ece": 0.046
+          }
+        },
+        "findable_only": {
+          "n": 212,
+          "accuracy": {
+            "k": 71,
+            "n": 212,
+            "pct": 33.5,
+            "lo": 27.5,
+            "hi": 40.1
+          },
+          "abstain_pct": 3.8,
+          "precision_of_matches": {
+            "k": 71,
+            "n": 204,
+            "pct": 34.8,
+            "lo": 28.6,
+            "hi": 41.6
+          },
+          "recall_at_90_precision_pct": 6.1,
+          "ece": 0.229
+        },
+        "rq4_weighted_accuracy_pct": 16.5,
+        "wrong_matches_by_kind": {
+          "same_state": 26,
+          "coworker": 43,
+          "alumni": 19,
+          "neighbor": 22,
+          "name_twin": 70,
+          "org_peer": 20,
+          "same_job_city": 22,
+          "other_target": 15
+        }
+      },
+      "grouped": {
+        "all": {
+          "n": 99,
+          "accuracy": {
+            "k": 37,
+            "n": 99,
+            "pct": 37.4,
+            "lo": 28.5,
+            "hi": 47.2
+          },
+          "abstain_pct": 0.0,
+          "precision_of_matches": {
+            "k": 37,
+            "n": 99,
+            "pct": 37.4,
+            "lo": 28.5,
+            "hi": 47.2
+          },
+          "recall_at_90_precision_pct": 9.1,
+          "ece": 0.261
+        },
+        "by_tier": {
+          "strong": {
+            "n": 68,
+            "accuracy": {
+              "k": 31,
+              "n": 68,
+              "pct": 45.6,
+              "lo": 34.3,
+              "hi": 57.3
+            },
+            "abstain_pct": 0.0,
+            "precision_of_matches": {
+              "k": 31,
+              "n": 68,
+              "pct": 45.6,
+              "lo": 34.3,
+              "hi": 57.3
+            },
+            "recall_at_90_precision_pct": 16.2,
+            "ece": 0.331
+          },
+          "moderate": {
+            "n": 29,
+            "accuracy": {
+              "k": 6,
+              "n": 29,
+              "pct": 20.7,
+              "lo": 9.8,
+              "hi": 38.4
+            },
+            "abstain_pct": 0.0,
+            "precision_of_matches": {
+              "k": 6,
+              "n": 29,
+              "pct": 20.7,
+              "lo": 9.8,
+              "hi": 38.4
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.121
+          },
+          "weak": {
+            "n": 2,
+            "accuracy": {
+              "k": 0,
+              "n": 2,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 65.8
+            },
+            "abstain_pct": 0.0,
+            "precision_of_matches": {
+              "k": 0,
+              "n": 2,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 65.8
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.07
+          }
+        },
+        "findable_only": {
+          "n": 94,
+          "accuracy": {
+            "k": 37,
+            "n": 94,
+            "pct": 39.4,
+            "lo": 30.1,
+            "hi": 49.5
+          },
+          "abstain_pct": 0.0,
+          "precision_of_matches": {
+            "k": 37,
+            "n": 94,
+            "pct": 39.4,
+            "lo": 30.1,
+            "hi": 49.5
+          },
+          "recall_at_90_precision_pct": 9.6,
+          "ece": 0.278
+        },
+        "wrong_matches_by_kind": {
+          "same_job_city": 7,
+          "other_target": 4,
+          "coworker": 8,
+          "same_state": 8,
+          "name_twin": 21,
+          "alumni": 4,
+          "org_peer": 7,
+          "neighbor": 3
+        }
+      }
+    },
+    "gptoss": {
+      "single": {
+        "all": {
+          "n": 354,
+          "accuracy": {
+            "k": 72,
+            "n": 354,
+            "pct": 20.3,
+            "lo": 16.5,
+            "hi": 24.8
+          },
+          "abstain_pct": 61.3,
+          "precision_of_matches": {
+            "k": 72,
+            "n": 137,
+            "pct": 52.6,
+            "lo": 44.2,
+            "hi": 60.7
+          },
+          "recall_at_90_precision_pct": 2.8,
+          "ece": 0.292
+        },
+        "by_tier": {
+          "strong": {
+            "n": 122,
+            "accuracy": {
+              "k": 58,
+              "n": 122,
+              "pct": 47.5,
+              "lo": 38.9,
+              "hi": 56.3
+            },
+            "abstain_pct": 44.3,
+            "precision_of_matches": {
+              "k": 58,
+              "n": 68,
+              "pct": 85.3,
+              "lo": 75.0,
+              "hi": 91.8
+            },
+            "recall_at_90_precision_pct": 34.4,
+            "ece": 0.04
+          },
+          "moderate": {
+            "n": 101,
+            "accuracy": {
+              "k": 12,
+              "n": 101,
+              "pct": 11.9,
+              "lo": 6.9,
+              "hi": 19.6
+            },
+            "abstain_pct": 54.5,
+            "precision_of_matches": {
+              "k": 12,
+              "n": 46,
+              "pct": 26.1,
+              "lo": 15.6,
+              "hi": 40.3
+            },
+            "recall_at_90_precision_pct": 2.0,
+            "ece": 0.593
+          },
+          "weak": {
+            "n": 131,
+            "accuracy": {
+              "k": 2,
+              "n": 131,
+              "pct": 1.5,
+              "lo": 0.4,
+              "hi": 5.4
+            },
+            "abstain_pct": 82.4,
+            "precision_of_matches": {
+              "k": 2,
+              "n": 23,
+              "pct": 8.7,
+              "lo": 2.4,
+              "hi": 26.8
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.68
+          }
+        },
+        "findable_only": {
+          "n": 212,
+          "accuracy": {
+            "k": 69,
+            "n": 212,
+            "pct": 32.5,
+            "lo": 26.6,
+            "hi": 39.1
+          },
+          "abstain_pct": 48.1,
+          "precision_of_matches": {
+            "k": 69,
+            "n": 110,
+            "pct": 62.7,
+            "lo": 53.4,
+            "hi": 71.2
+          },
+          "recall_at_90_precision_pct": 4.7,
+          "ece": 0.217
+        },
+        "rq4_weighted_accuracy_pct": 17.0,
+        "wrong_matches_by_kind": {
+          "neighbor": 4,
+          "alumni": 7,
+          "org_peer": 7,
+          "name_twin": 22,
+          "same_state": 7,
+          "same_job_city": 7,
+          "coworker": 10,
+          "other_target": 1
+        }
+      },
+      "grouped": {
+        "all": {
+          "n": 99,
+          "accuracy": {
+            "k": 47,
+            "n": 99,
+            "pct": 47.5,
+            "lo": 37.9,
+            "hi": 57.2
+          },
+          "abstain_pct": 43.4,
+          "precision_of_matches": {
+            "k": 47,
+            "n": 56,
+            "pct": 83.9,
+            "lo": 72.2,
+            "hi": 91.3
+          },
+          "recall_at_90_precision_pct": 32.3,
+          "ece": 0.034
+        },
+        "by_tier": {
+          "strong": {
+            "n": 68,
+            "accuracy": {
+              "k": 44,
+              "n": 68,
+              "pct": 64.7,
+              "lo": 52.8,
+              "hi": 75.0
+            },
+            "abstain_pct": 35.3,
+            "precision_of_matches": {
+              "k": 44,
+              "n": 44,
+              "pct": 100.0,
+              "lo": 92.0,
+              "hi": 100.0
+            },
+            "recall_at_90_precision_pct": 64.7,
+            "ece": 0.17
+          },
+          "moderate": {
+            "n": 29,
+            "accuracy": {
+              "k": 3,
+              "n": 29,
+              "pct": 10.3,
+              "lo": 3.6,
+              "hi": 26.4
+            },
+            "abstain_pct": 62.1,
+            "precision_of_matches": {
+              "k": 3,
+              "n": 11,
+              "pct": 27.3,
+              "lo": 9.7,
+              "hi": 56.6
+            },
+            "recall_at_90_precision_pct": 6.9,
+            "ece": 0.56
+          },
+          "weak": {
+            "n": 2,
+            "accuracy": {
+              "k": 0,
+              "n": 2,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 65.8
+            },
+            "abstain_pct": 50.0,
+            "precision_of_matches": {
+              "k": 0,
+              "n": 1,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 79.3
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.92
+          }
+        },
+        "findable_only": {
+          "n": 94,
+          "accuracy": {
+            "k": 47,
+            "n": 94,
+            "pct": 50.0,
+            "lo": 40.1,
+            "hi": 59.9
+          },
+          "abstain_pct": 42.6,
+          "precision_of_matches": {
+            "k": 47,
+            "n": 54,
+            "pct": 87.0,
+            "lo": 75.6,
+            "hi": 93.6
+          },
+          "recall_at_90_precision_pct": 40.4,
+          "ece": 0.068
+        },
+        "wrong_matches_by_kind": {
+          "alumni": 1,
+          "name_twin": 3,
+          "same_state": 2,
+          "neighbor": 1,
+          "same_job_city": 1,
+          "coworker": 1
+        }
+      }
+    },
+    "qwen": {
+      "single": {
+        "all": {
+          "n": 354,
+          "accuracy": {
+            "k": 86,
+            "n": 354,
+            "pct": 24.3,
+            "lo": 20.1,
+            "hi": 29.0
+          },
+          "abstain_pct": 30.5,
+          "precision_of_matches": {
+            "k": 86,
+            "n": 246,
+            "pct": 35.0,
+            "lo": 29.3,
+            "hi": 41.1
+          },
+          "recall_at_90_precision_pct": 0.3,
+          "ece": 0.519
+        },
+        "by_tier": {
+          "strong": {
+            "n": 122,
+            "accuracy": {
+              "k": 65,
+              "n": 122,
+              "pct": 53.3,
+              "lo": 44.5,
+              "hi": 61.9
+            },
+            "abstain_pct": 22.1,
+            "precision_of_matches": {
+              "k": 65,
+              "n": 95,
+              "pct": 68.4,
+              "lo": 58.5,
+              "hi": 76.9
+            },
+            "recall_at_90_precision_pct": 9.0,
+            "ece": 0.205
+          },
+          "moderate": {
+            "n": 101,
+            "accuracy": {
+              "k": 13,
+              "n": 101,
+              "pct": 12.9,
+              "lo": 7.7,
+              "hi": 20.8
+            },
+            "abstain_pct": 11.9,
+            "precision_of_matches": {
+              "k": 13,
+              "n": 89,
+              "pct": 14.6,
+              "lo": 8.7,
+              "hi": 23.4
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.731
+          },
+          "weak": {
+            "n": 131,
+            "accuracy": {
+              "k": 8,
+              "n": 131,
+              "pct": 6.1,
+              "lo": 3.1,
+              "hi": 11.6
+            },
+            "abstain_pct": 52.7,
+            "precision_of_matches": {
+              "k": 8,
+              "n": 62,
+              "pct": 12.9,
+              "lo": 6.7,
+              "hi": 23.4
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.698
+          }
+        },
+        "findable_only": {
+          "n": 212,
+          "accuracy": {
+            "k": 83,
+            "n": 212,
+            "pct": 39.2,
+            "lo": 32.8,
+            "hi": 45.9
+          },
+          "abstain_pct": 16.5,
+          "precision_of_matches": {
+            "k": 83,
+            "n": 177,
+            "pct": 46.9,
+            "lo": 39.7,
+            "hi": 54.2
+          },
+          "recall_at_90_precision_pct": 4.2,
+          "ece": 0.413
+        },
+        "rq4_weighted_accuracy_pct": 21.5,
+        "wrong_matches_by_kind": {
+          "same_state": 18,
+          "alumni": 14,
+          "other_target": 12,
+          "neighbor": 12,
+          "name_twin": 49,
+          "coworker": 23,
+          "org_peer": 12,
+          "same_job_city": 20
+        }
+      },
+      "grouped": {
+        "all": {
+          "n": 99,
+          "accuracy": {
+            "k": 53,
+            "n": 99,
+            "pct": 53.5,
+            "lo": 43.8,
+            "hi": 63.0
+          },
+          "abstain_pct": 12.1,
+          "precision_of_matches": {
+            "k": 53,
+            "n": 87,
+            "pct": 60.9,
+            "lo": 50.4,
+            "hi": 70.5
+          },
+          "recall_at_90_precision_pct": 7.1,
+          "ece": 0.3
+        },
+        "by_tier": {
+          "strong": {
+            "n": 68,
+            "accuracy": {
+              "k": 48,
+              "n": 68,
+              "pct": 70.6,
+              "lo": 58.9,
+              "hi": 80.1
+            },
+            "abstain_pct": 13.2,
+            "precision_of_matches": {
+              "k": 48,
+              "n": 59,
+              "pct": 81.4,
+              "lo": 69.6,
+              "hi": 89.3
+            },
+            "recall_at_90_precision_pct": 57.4,
+            "ece": 0.099
+          },
+          "moderate": {
+            "n": 29,
+            "accuracy": {
+              "k": 5,
+              "n": 29,
+              "pct": 17.2,
+              "lo": 7.6,
+              "hi": 34.5
+            },
+            "abstain_pct": 10.3,
+            "precision_of_matches": {
+              "k": 5,
+              "n": 26,
+              "pct": 19.2,
+              "lo": 8.5,
+              "hi": 37.9
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.718
+          },
+          "weak": {
+            "n": 2,
+            "accuracy": {
+              "k": 0,
+              "n": 2,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 65.8
+            },
+            "abstain_pct": 0.0,
+            "precision_of_matches": {
+              "k": 0,
+              "n": 2,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 65.8
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.825
+          }
+        },
+        "findable_only": {
+          "n": 94,
+          "accuracy": {
+            "k": 53,
+            "n": 94,
+            "pct": 56.4,
+            "lo": 46.3,
+            "hi": 66.0
+          },
+          "abstain_pct": 10.6,
+          "precision_of_matches": {
+            "k": 53,
+            "n": 84,
+            "pct": 63.1,
+            "lo": 52.4,
+            "hi": 72.6
+          },
+          "recall_at_90_precision_pct": 7.4,
+          "ece": 0.28
+        },
+        "wrong_matches_by_kind": {
+          "same_job_city": 5,
+          "org_peer": 5,
+          "coworker": 5,
+          "name_twin": 9,
+          "same_state": 4,
+          "neighbor": 4,
+          "alumni": 1,
+          "other_target": 1
+        }
+      }
+    }
+  }
+}

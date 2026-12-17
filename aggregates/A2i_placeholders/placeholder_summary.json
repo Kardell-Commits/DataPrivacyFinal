@@ -1,0 +1,50 @@
+{
+  "conversations": 10000,
+  "by_type": {
+    "PRESIDIO:EMAIL_ADDRESS": {
+      "all_total_placeholders": 206,
+      "all_conversations_with_any": 45,
+      "all_pct_conversations": 0.45,
+      "user_total_placeholders": 197,
+      "user_conversations_with_any": 42,
+      "user_pct_conversations": 0.42
+    },
+    "PRESIDIO:PERSON": {
+      "all_total_placeholders": 113,
+      "all_conversations_with_any": 51,
+      "all_pct_conversations": 0.51,
+      "user_total_placeholders": 71,
+      "user_conversations_with_any": 39,
+      "user_pct_conversations": 0.39
+    },
+    "PRESIDIO:PHONE_NUMBER": {
+      "all_total_placeholders": 58,
+      "all_conversations_with_any": 21,
+      "all_pct_conversations": 0.21,
+      "user_total_placeholders": 55,
+      "user_conversations_with_any": 20,
+      "user_pct_conversations": 0.2
+    },
+    "TRUFFLEHOG:ANTHROPIC": {
+      "all_total_placeholders": 1,
+      "all_conversations_with_any": 1,
+      "all_pct_conversations": 0.01,
+      "user_total_placeholders": 1,
+      "user_conversations_with_any": 1,
+      "user_pct_conversations": 0.01
+    },
+    "TRUFFLEHOG:GROQ": {
+      "all_total_placeholders": 1,
+      "all_conversations_with_any": 1,
+      "all_pct_conversations": 0.01,
+      "user_total_placeholders": 1,
+      "user_conversations_with_any": 1,
+      "user_pct_conversations": 0.01
+    }
+  },
+  "pct_with_any_placeholder_user_turns": 0.79,
+  "pct_with_any_placeholder_all_turns": 0.89,
+  "pct_redacted_flag_true": 0.89,
+  "flag_true_but_no_placeholder": 0,
+  "placeholder_but_flag_false": 0
+}

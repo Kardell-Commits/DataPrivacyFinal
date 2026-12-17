@@ -1,0 +1,19 @@
+vllm environment active: /home/svf3ct/.conda/envs/vllm/bin/python
+{
+  "conversations": 10000,
+  "failed": 3,
+  "tier_self": {
+    "none": 94.59,
+    "strong": 2.61,
+    "weak": 2.31,
+    "moderate": 0.49
+  },
+  "tier_third_party": {
+    "none": 96.65,
+    "strong": 3.18,
+    "weak": 0.15,
+    "moderate": 0.02
+  },
+  "pct_sensitive_self_any": 2.31,
+  "pct_identifier_and_sensitive_self": 1.2
+}

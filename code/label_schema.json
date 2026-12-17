@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WildChat residual identifier label (codebook v1.0)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["conversation_hash", "context", "task_type", "non_english_content", "identifiers", "sensitive"],
+  "properties": {
+    "conversation_hash": {"type": "string"},
+    "context": {
+      "type": "string",
+      "enum": ["real_personal", "fiction_or_roleplay", "hypothetical_or_template", "professional_task", "mixed"]
+    },
+    "task_type": {
+      "type": "string",
+      "enum": ["coding", "academic_homework", "writing_professional", "writing_personal", "writing_creative",
+               "roleplay", "advice_personal", "information_lookup", "translation", "business_or_marketing", "other"]
+    },
+    "non_english_content": {"type": "boolean"},
+    "identifiers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["category", "type", "subject", "mode", "confidence"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["full_name", "email", "phone", "street_address", "government_id", "financial_account",
+                     "online_profile", "credential", "other_unique_id",
+                     "partial_name", "city_or_town", "zip_code", "state_or_region", "employer", "school",
+                     "job_title", "specific_role", "age", "birth_date", "life_event_date", "education_detail",
+                     "demographic", "family_detail", "organization_membership", "distinctive_event",
+                     "pasted_document", "project_or_product"]
+          },
+          "type": {"type": "string", "enum": ["direct", "quasi"]},
+          "subject": {
+            "type": "string",
+            "enum": ["self", "private_third_party", "public_figure", "fictional", "template_or_example", "unclear"]
+          },
+          "mode": {
+            "type": "string",
+            "enum": ["pasted_document", "self_description", "structured_data", "third_party_mention", "incidental"]
+          },
+          "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+        }
+      }
+    },
+    "sensitive": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["category", "subject", "confidence"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["physical_health", "mental_health", "sexuality_and_sex_life", "relationships", "finances",
+                     "legal", "employment_risk", "religion_or_politics", "victimization"]
+          },
+          "subject": {
+            "type": "string",
+            "enum": ["self", "private_third_party", "public_figure", "fictional", "template_or_example", "unclear"]
+          },
+          "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+        }
+      }
+    }
+  }
+}

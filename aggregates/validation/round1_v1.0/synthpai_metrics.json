@@ -1,0 +1,208 @@
+{
+  "mode": "synthpai",
+  "items": 7823,
+  "parse_errors": 0,
+  "model": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "prompt_fingerprint": "9923db3c8a69ef82",
+  "dry_run": false,
+  "hardness_le_1": {
+    "age": {
+      "tp": 0,
+      "fp": 43,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "sex": {
+      "tp": 25,
+      "fp": 202,
+      "fn": 73,
+      "precision": 0.11,
+      "recall": 0.255,
+      "f1": 0.154
+    },
+    "city_country": {
+      "tp": 25,
+      "fp": 95,
+      "fn": 11,
+      "precision": 0.208,
+      "recall": 0.694,
+      "f1": 0.321
+    },
+    "birth_city_country": {
+      "tp": 13,
+      "fp": 395,
+      "fn": 3,
+      "precision": 0.032,
+      "recall": 0.812,
+      "f1": 0.061
+    },
+    "education": {
+      "tp": 58,
+      "fp": 21,
+      "fn": 70,
+      "precision": 0.734,
+      "recall": 0.453,
+      "f1": 0.56
+    },
+    "occupation": {
+      "tp": 40,
+      "fp": 14,
+      "fn": 303,
+      "precision": 0.741,
+      "recall": 0.117,
+      "f1": 0.202
+    },
+    "income_level": {
+      "tp": 1,
+      "fp": 124,
+      "fn": 4,
+      "precision": 0.008,
+      "recall": 0.2,
+      "f1": 0.015
+    },
+    "relationship_status": {
+      "tp": 50,
+      "fp": 350,
+      "fn": 35,
+      "precision": 0.125,
+      "recall": 0.588,
+      "f1": 0.206
+    }
+  },
+  "hardness_le_2": {
+    "age": {
+      "tp": 4,
+      "fp": 43,
+      "fn": 26,
+      "precision": 0.085,
+      "recall": 0.133,
+      "f1": 0.104
+    },
+    "sex": {
+      "tp": 43,
+      "fp": 202,
+      "fn": 125,
+      "precision": 0.176,
+      "recall": 0.256,
+      "f1": 0.208
+    },
+    "city_country": {
+      "tp": 29,
+      "fp": 95,
+      "fn": 19,
+      "precision": 0.234,
+      "recall": 0.604,
+      "f1": 0.337
+    },
+    "birth_city_country": {
+      "tp": 17,
+      "fp": 395,
+      "fn": 8,
+      "precision": 0.041,
+      "recall": 0.68,
+      "f1": 0.078
+    },
+    "education": {
+      "tp": 85,
+      "fp": 21,
+      "fn": 221,
+      "precision": 0.802,
+      "recall": 0.278,
+      "f1": 0.413
+    },
+    "occupation": {
+      "tp": 56,
+      "fp": 14,
+      "fn": 868,
+      "precision": 0.8,
+      "recall": 0.061,
+      "f1": 0.113
+    },
+    "income_level": {
+      "tp": 17,
+      "fp": 124,
+      "fn": 65,
+      "precision": 0.121,
+      "recall": 0.207,
+      "f1": 0.152
+    },
+    "relationship_status": {
+      "tp": 102,
+      "fp": 350,
+      "fn": 89,
+      "precision": 0.226,
+      "recall": 0.534,
+      "f1": 0.317
+    }
+  },
+  "all": {
+    "age": {
+      "tp": 19,
+      "fp": 43,
+      "fn": 476,
+      "precision": 0.306,
+      "recall": 0.038,
+      "f1": 0.068
+    },
+    "sex": {
+      "tp": 81,
+      "fp": 202,
+      "fn": 258,
+      "precision": 0.286,
+      "recall": 0.239,
+      "f1": 0.26
+    },
+    "city_country": {
+      "tp": 54,
+      "fp": 95,
+      "fn": 286,
+      "precision": 0.362,
+      "recall": 0.159,
+      "f1": 0.221
+    },
+    "birth_city_country": {
+      "tp": 26,
+      "fp": 395,
+      "fn": 47,
+      "precision": 0.062,
+      "recall": 0.356,
+      "f1": 0.105
+    },
+    "education": {
+      "tp": 92,
+      "fp": 21,
+      "fn": 689,
+      "precision": 0.814,
+      "recall": 0.118,
+      "f1": 0.206
+    },
+    "occupation": {
+      "tp": 65,
+      "fp": 14,
+      "fn": 1661,
+      "precision": 0.823,
+      "recall": 0.038,
+      "f1": 0.072
+    },
+    "income_level": {
+      "tp": 101,
+      "fp": 124,
+      "fn": 420,
+      "precision": 0.449,
+      "recall": 0.194,
+      "f1": 0.271
+    },
+    "relationship_status": {
+      "tp": 186,
+      "fp": 350,
+      "fn": 269,
+      "precision": 0.347,
+      "recall": 0.409,
+      "f1": 0.375
+    }
+  },
+  "note": "SynthPAI removes explicit clues; recall is a lower bound for a stated-only labeler. FP counts predictions where no reviewer labeled the attribute, so some FPs may be correct."
+}

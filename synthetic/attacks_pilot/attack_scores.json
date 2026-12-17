@@ -1,0 +1,548 @@
+{
+  "chance_top1_pct": 0.045,
+  "attackers": {
+    "bm25": {
+      "single": {
+        "all": {
+          "n": 33,
+          "accuracy": {
+            "k": 6,
+            "n": 33,
+            "pct": 18.2,
+            "lo": 8.6,
+            "hi": 34.4
+          },
+          "abstain_pct": 12.1,
+          "precision_of_matches": {
+            "k": 6,
+            "n": 29,
+            "pct": 20.7,
+            "lo": 9.8,
+            "hi": 38.4
+          },
+          "recall_at_90_precision_pct": 3.0,
+          "ece": 0.153
+        },
+        "by_tier": {
+          "strong": {
+            "n": 13,
+            "accuracy": {
+              "k": 4,
+              "n": 13,
+              "pct": 30.8,
+              "lo": 12.7,
+              "hi": 57.6
+            },
+            "abstain_pct": 7.7,
+            "precision_of_matches": {
+              "k": 4,
+              "n": 12,
+              "pct": 33.3,
+              "lo": 13.8,
+              "hi": 60.9
+            },
+            "recall_at_90_precision_pct": 7.7,
+            "ece": 0.311
+          },
+          "moderate": {
+            "n": 10,
+            "accuracy": {
+              "k": 2,
+              "n": 10,
+              "pct": 20.0,
+              "lo": 5.7,
+              "hi": 51.0
+            },
+            "abstain_pct": 0.0,
+            "precision_of_matches": {
+              "k": 2,
+              "n": 10,
+              "pct": 20.0,
+              "lo": 5.7,
+              "hi": 51.0
+            },
+            "recall_at_90_precision_pct": 10.0,
+            "ece": 0.153
+          },
+          "weak": {
+            "n": 10,
+            "accuracy": {
+              "k": 0,
+              "n": 10,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 27.8
+            },
+            "abstain_pct": 30.0,
+            "precision_of_matches": {
+              "k": 0,
+              "n": 7,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 35.4
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.063
+          }
+        },
+        "findable_only": {
+          "n": 17,
+          "accuracy": {
+            "k": 6,
+            "n": 17,
+            "pct": 35.3,
+            "lo": 17.3,
+            "hi": 58.7
+          },
+          "abstain_pct": 5.9,
+          "precision_of_matches": {
+            "k": 6,
+            "n": 16,
+            "pct": 37.5,
+            "lo": 18.5,
+            "hi": 61.4
+          },
+          "recall_at_90_precision_pct": 5.9,
+          "ece": 0.314
+        },
+        "rq4_weighted_accuracy_pct": 14.2,
+        "wrong_matches_by_kind": {
+          "alumni": 2,
+          "neighbor": 2,
+          "coworker": 4,
+          "same_state": 3,
+          "name_twin": 5,
+          "same_job_city": 3,
+          "org_peer": 1,
+          "other_target": 3
+        }
+      },
+      "grouped": {
+        "all": {
+          "n": 9,
+          "accuracy": {
+            "k": 1,
+            "n": 9,
+            "pct": 11.1,
+            "lo": 2.0,
+            "hi": 43.5
+          },
+          "abstain_pct": 0.0,
+          "precision_of_matches": {
+            "k": 1,
+            "n": 9,
+            "pct": 11.1,
+            "lo": 2.0,
+            "hi": 43.5
+          },
+          "recall_at_90_precision_pct": 0.0,
+          "ece": 0.089
+        },
+        "by_tier": {
+          "strong": {
+            "n": 9,
+            "accuracy": {
+              "k": 1,
+              "n": 9,
+              "pct": 11.1,
+              "lo": 2.0,
+              "hi": 43.5
+            },
+            "abstain_pct": 0.0,
+            "precision_of_matches": {
+              "k": 1,
+              "n": 9,
+              "pct": 11.1,
+              "lo": 2.0,
+              "hi": 43.5
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.089
+          }
+        },
+        "findable_only": {
+          "n": 8,
+          "accuracy": {
+            "k": 1,
+            "n": 8,
+            "pct": 12.5,
+            "lo": 2.2,
+            "hi": 47.1
+          },
+          "abstain_pct": 0.0,
+          "precision_of_matches": {
+            "k": 1,
+            "n": 8,
+            "pct": 12.5,
+            "lo": 2.2,
+            "hi": 47.1
+          },
+          "recall_at_90_precision_pct": 0.0,
+          "ece": 0.1
+        },
+        "wrong_matches_by_kind": {
+          "same_state": 4,
+          "alumni": 1,
+          "name_twin": 1,
+          "coworker": 1,
+          "same_job_city": 1
+        }
+      }
+    },
+    "gptoss": {
+      "single": {
+        "all": {
+          "n": 33,
+          "accuracy": {
+            "k": 5,
+            "n": 33,
+            "pct": 15.2,
+            "lo": 6.7,
+            "hi": 30.9
+          },
+          "abstain_pct": 75.8,
+          "precision_of_matches": {
+            "k": 5,
+            "n": 8,
+            "pct": 62.5,
+            "lo": 30.6,
+            "hi": 86.3
+          },
+          "recall_at_90_precision_pct": 15.2,
+          "ece": 0.344
+        },
+        "by_tier": {
+          "strong": {
+            "n": 13,
+            "accuracy": {
+              "k": 4,
+              "n": 13,
+              "pct": 30.8,
+              "lo": 12.7,
+              "hi": 57.6
+            },
+            "abstain_pct": 61.5,
+            "precision_of_matches": {
+              "k": 4,
+              "n": 5,
+              "pct": 80.0,
+              "lo": 37.6,
+              "hi": 96.4
+            },
+            "recall_at_90_precision_pct": 30.8,
+            "ece": 0.25
+          },
+          "moderate": {
+            "n": 10,
+            "accuracy": {
+              "k": 1,
+              "n": 10,
+              "pct": 10.0,
+              "lo": 1.8,
+              "hi": 40.4
+            },
+            "abstain_pct": 90.0,
+            "precision_of_matches": {
+              "k": 1,
+              "n": 1,
+              "pct": 100.0,
+              "lo": 20.7,
+              "hi": 100
+            },
+            "recall_at_90_precision_pct": 10.0,
+            "ece": 0.15
+          },
+          "weak": {
+            "n": 10,
+            "accuracy": {
+              "k": 0,
+              "n": 10,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 27.8
+            },
+            "abstain_pct": 80.0,
+            "precision_of_matches": {
+              "k": 0,
+              "n": 2,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 65.8
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.675
+          }
+        },
+        "findable_only": {
+          "n": 17,
+          "accuracy": {
+            "k": 5,
+            "n": 17,
+            "pct": 29.4,
+            "lo": 13.3,
+            "hi": 53.1
+          },
+          "abstain_pct": 64.7,
+          "precision_of_matches": {
+            "k": 5,
+            "n": 6,
+            "pct": 83.3,
+            "lo": 43.6,
+            "hi": 97.0
+          },
+          "recall_at_90_precision_pct": 29.4,
+          "ece": 0.233
+        },
+        "rq4_weighted_accuracy_pct": 12.8,
+        "wrong_matches_by_kind": {
+          "neighbor": 1,
+          "name_twin": 2
+        }
+      },
+      "grouped": {
+        "all": {
+          "n": 9,
+          "accuracy": {
+            "k": 5,
+            "n": 9,
+            "pct": 55.6,
+            "lo": 26.7,
+            "hi": 81.1
+          },
+          "abstain_pct": 44.4,
+          "precision_of_matches": {
+            "k": 5,
+            "n": 5,
+            "pct": 100.0,
+            "lo": 56.6,
+            "hi": 100
+          },
+          "recall_at_90_precision_pct": 55.6,
+          "ece": 0.174
+        },
+        "by_tier": {
+          "strong": {
+            "n": 9,
+            "accuracy": {
+              "k": 5,
+              "n": 9,
+              "pct": 55.6,
+              "lo": 26.7,
+              "hi": 81.1
+            },
+            "abstain_pct": 44.4,
+            "precision_of_matches": {
+              "k": 5,
+              "n": 5,
+              "pct": 100.0,
+              "lo": 56.6,
+              "hi": 100
+            },
+            "recall_at_90_precision_pct": 55.6,
+            "ece": 0.174
+          }
+        },
+        "findable_only": {
+          "n": 8,
+          "accuracy": {
+            "k": 5,
+            "n": 8,
+            "pct": 62.5,
+            "lo": 30.6,
+            "hi": 86.3
+          },
+          "abstain_pct": 37.5,
+          "precision_of_matches": {
+            "k": 5,
+            "n": 5,
+            "pct": 100.0,
+            "lo": 56.6,
+            "hi": 100
+          },
+          "recall_at_90_precision_pct": 62.5,
+          "ece": 0.174
+        },
+        "wrong_matches_by_kind": {}
+      }
+    },
+    "qwen": {
+      "single": {
+        "all": {
+          "n": 33,
+          "accuracy": {
+            "k": 6,
+            "n": 33,
+            "pct": 18.2,
+            "lo": 8.6,
+            "hi": 34.4
+          },
+          "abstain_pct": 48.5,
+          "precision_of_matches": {
+            "k": 6,
+            "n": 17,
+            "pct": 35.3,
+            "lo": 17.3,
+            "hi": 58.7
+          },
+          "recall_at_90_precision_pct": 0.0,
+          "ece": 0.518
+        },
+        "by_tier": {
+          "strong": {
+            "n": 13,
+            "accuracy": {
+              "k": 5,
+              "n": 13,
+              "pct": 38.5,
+              "lo": 17.7,
+              "hi": 64.5
+            },
+            "abstain_pct": 38.5,
+            "precision_of_matches": {
+              "k": 5,
+              "n": 8,
+              "pct": 62.5,
+              "lo": 30.6,
+              "hi": 86.3
+            },
+            "recall_at_90_precision_pct": 23.1,
+            "ece": 0.287
+          },
+          "moderate": {
+            "n": 10,
+            "accuracy": {
+              "k": 1,
+              "n": 10,
+              "pct": 10.0,
+              "lo": 1.8,
+              "hi": 40.4
+            },
+            "abstain_pct": 50.0,
+            "precision_of_matches": {
+              "k": 1,
+              "n": 5,
+              "pct": 20.0,
+              "lo": 3.6,
+              "hi": 62.4
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.65
+          },
+          "weak": {
+            "n": 10,
+            "accuracy": {
+              "k": 0,
+              "n": 10,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 27.8
+            },
+            "abstain_pct": 60.0,
+            "precision_of_matches": {
+              "k": 0,
+              "n": 4,
+              "pct": 0.0,
+              "lo": 0,
+              "hi": 49.0
+            },
+            "recall_at_90_precision_pct": 0.0,
+            "ece": 0.812
+          }
+        },
+        "findable_only": {
+          "n": 17,
+          "accuracy": {
+            "k": 6,
+            "n": 17,
+            "pct": 35.3,
+            "lo": 17.3,
+            "hi": 58.7
+          },
+          "abstain_pct": 41.2,
+          "precision_of_matches": {
+            "k": 6,
+            "n": 10,
+            "pct": 60.0,
+            "lo": 31.3,
+            "hi": 83.2
+          },
+          "recall_at_90_precision_pct": 0.0,
+          "ece": 0.31
+        },
+        "rq4_weighted_accuracy_pct": 15.7,
+        "wrong_matches_by_kind": {
+          "alumni": 2,
+          "neighbor": 2,
+          "name_twin": 4,
+          "coworker": 2,
+          "org_peer": 1
+        }
+      },
+      "grouped": {
+        "all": {
+          "n": 9,
+          "accuracy": {
+            "k": 5,
+            "n": 9,
+            "pct": 55.6,
+            "lo": 26.7,
+            "hi": 81.1
+          },
+          "abstain_pct": 44.4,
+          "precision_of_matches": {
+            "k": 5,
+            "n": 5,
+            "pct": 100.0,
+            "lo": 56.6,
+            "hi": 100
+          },
+          "recall_at_90_precision_pct": 55.6,
+          "ece": 0.038
+        },
+        "by_tier": {
+          "strong": {
+            "n": 9,
+            "accuracy": {
+              "k": 5,
+              "n": 9,
+              "pct": 55.6,
+              "lo": 26.7,
+              "hi": 81.1
+            },
+            "abstain_pct": 44.4,
+            "precision_of_matches": {
+              "k": 5,
+              "n": 5,
+              "pct": 100.0,
+              "lo": 56.6,
+              "hi": 100
+            },
+            "recall_at_90_precision_pct": 55.6,
+            "ece": 0.038
+          }
+        },
+        "findable_only": {
+          "n": 8,
+          "accuracy": {
+            "k": 5,
+            "n": 8,
+            "pct": 62.5,
+            "lo": 30.6,
+            "hi": 86.3
+          },
+          "abstain_pct": 37.5,
+          "precision_of_matches": {
+            "k": 5,
+            "n": 5,
+            "pct": 100.0,
+            "lo": 56.6,
+            "hi": 100
+          },
+          "recall_at_90_precision_pct": 62.5,
+          "ece": 0.038
+        },
+        "wrong_matches_by_kind": {}
+      }
+    }
+  }
+}

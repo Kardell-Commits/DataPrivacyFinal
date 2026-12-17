@@ -1,0 +1,185 @@
+{
+  "n_items": 150,
+  "judge": "gpt-oss-120b",
+  "responder": "Qwen3-32B",
+  "policies": {
+    "raw": {
+      "n": 150,
+      "words_kept_pct": 100.0,
+      "mean_rating": 8.65,
+      "rating_ci": [
+        8.47,
+        8.81
+      ]
+    },
+    "wildchat": {
+      "n": 150,
+      "words_kept_pct": 99.6,
+      "mean_rating": 8.61,
+      "rating_ci": [
+        8.42,
+        8.77
+      ],
+      "mean_change_vs_raw": -0.04,
+      "change_ci": [
+        -0.15,
+        0.09
+      ],
+      "pairwise_n": 150,
+      "win_pct": 11.3,
+      "tie_pct": 66.0,
+      "loss_pct": 22.7,
+      "order_inconsistent_pct": 47.3
+    },
+    "presidio_direct": {
+      "n": 150,
+      "words_kept_pct": 99.5,
+      "mean_rating": 8.64,
+      "rating_ci": [
+        8.47,
+        8.78
+      ],
+      "mean_change_vs_raw": -0.01,
+      "change_ci": [
+        -0.13,
+        0.12
+      ],
+      "pairwise_n": 150,
+      "win_pct": 14.0,
+      "tie_pct": 67.3,
+      "loss_pct": 18.7,
+      "order_inconsistent_pct": 47.3
+    },
+    "presidio_all": {
+      "n": 150,
+      "words_kept_pct": 95.3,
+      "mean_rating": 8.01,
+      "rating_ci": [
+        7.71,
+        8.28
+      ],
+      "mean_change_vs_raw": -0.63,
+      "change_ci": [
+        -0.89,
+        -0.39
+      ],
+      "pairwise_n": 150,
+      "win_pct": 4.7,
+      "tie_pct": 39.3,
+      "loss_pct": 56.0,
+      "order_inconsistent_pct": 38.7
+    },
+    "llm": {
+      "n": 150,
+      "words_kept_pct": 94.7,
+      "mean_rating": 7.82,
+      "rating_ci": [
+        7.47,
+        8.14
+      ],
+      "mean_change_vs_raw": -0.83,
+      "change_ci": [
+        -1.11,
+        -0.57
+      ],
+      "pairwise_n": 150,
+      "win_pct": 4.7,
+      "tie_pct": 37.3,
+      "loss_pct": 58.0,
+      "order_inconsistent_pct": 33.3
+    },
+    "llm_gptoss": {
+      "n": 150,
+      "words_kept_pct": 93.3,
+      "mean_rating": 7.86,
+      "rating_ci": [
+        7.53,
+        8.17
+      ],
+      "mean_change_vs_raw": -0.79,
+      "change_ci": [
+        -1.05,
+        -0.53
+      ],
+      "pairwise_n": 150,
+      "win_pct": 4.7,
+      "tie_pct": 34.7,
+      "loss_pct": 60.7,
+      "order_inconsistent_pct": 32.0
+    }
+  },
+  "by_task_type": {
+    "academic_homework": {
+      "raw": 9.0,
+      "wildchat": 8.57,
+      "presidio_direct": 9.0,
+      "presidio_all": 8.57,
+      "llm": 8.86,
+      "llm_gptoss": 8.29,
+      "n": 7
+    },
+    "advice_personal": {
+      "raw": 8.65,
+      "wildchat": 8.5,
+      "presidio_direct": 8.5,
+      "presidio_all": 8.4,
+      "llm": 8.8,
+      "llm_gptoss": 8.6,
+      "n": 20
+    },
+    "business_or_marketing": {
+      "raw": 8.89,
+      "wildchat": 8.89,
+      "presidio_direct": 8.67,
+      "presidio_all": 7.22,
+      "llm": 7.44,
+      "llm_gptoss": 8.0,
+      "n": 9
+    },
+    "coding": {
+      "raw": 8.29,
+      "wildchat": 8.29,
+      "presidio_direct": 8.57,
+      "presidio_all": 7.86,
+      "llm": 7.71,
+      "llm_gptoss": 7.86,
+      "n": 7
+    },
+    "information_lookup": {
+      "raw": 8.0,
+      "wildchat": 8.18,
+      "presidio_direct": 8.0,
+      "presidio_all": 6.68,
+      "llm": 5.77,
+      "llm_gptoss": 5.91,
+      "n": 22
+    },
+    "other": {
+      "raw": 8.68,
+      "wildchat": 8.52,
+      "presidio_direct": 8.88,
+      "presidio_all": 8.44,
+      "llm": 7.96,
+      "llm_gptoss": 8.28,
+      "n": 25
+    },
+    "writing_personal": {
+      "raw": 8.89,
+      "wildchat": 8.89,
+      "presidio_direct": 8.78,
+      "presidio_all": 7.89,
+      "llm": 8.17,
+      "llm_gptoss": 7.94,
+      "n": 18
+    },
+    "writing_professional": {
+      "raw": 8.81,
+      "wildchat": 8.81,
+      "presidio_direct": 8.79,
+      "presidio_all": 8.43,
+      "llm": 8.12,
+      "llm_gptoss": 8.14,
+      "n": 42
+    }
+  }
+}

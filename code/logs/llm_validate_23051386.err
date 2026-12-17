@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/validate_labeler.py", line 108, in <module>
+    backend = make_backend(DRY_RUN, MODEL, REVISION, MAX_MODEL_LEN, gen_schema)
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/labeler_common.py", line 213, in make_backend
+    return VLLMBackend(model, revision, max_model_len, gen_schema, max_tokens)
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/labeler_common.py", line 167, in __init__
+    self.llm = make_llm(model, revision, max_model_len)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/labeler_common.py", line 148, in make_llm
+    from vllm import LLM
+ModuleNotFoundError: No module named 'vllm'
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/validate_labeler.py", line 108, in <module>
+    backend = make_backend(DRY_RUN, MODEL, REVISION, MAX_MODEL_LEN, gen_schema)
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/labeler_common.py", line 213, in make_backend
+    return VLLMBackend(model, revision, max_model_len, gen_schema, max_tokens)
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/labeler_common.py", line 167, in __init__
+    self.llm = make_llm(model, revision, max_model_len)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/sfs/weka/scratch/svf3ct/Data_Privacy/code/labeler_common.py", line 148, in make_llm
+    from vllm import LLM
+ModuleNotFoundError: No module named 'vllm'

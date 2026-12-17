@@ -1,0 +1,17 @@
+grouping,group,n,n_identifiable,pct_identifiable,P_sens_given_id,P_sens_given_id_lo,P_sens_given_id_hi,P_sens_given_noid,P_sens_given_noid_lo,P_sens_given_noid_hi
+context,professional_task,5236,158,3.02,4.43,2.16,8.86,0.22,0.12,0.39
+context,fiction_or_roleplay,1583,22,1.39,18.18,7.31,38.52,0.19,0.07,0.56
+context,real_personal,1346,230,17.09,29.13,23.64,35.31,6.81,5.48,8.44
+context,hypothetical_or_template,1020,4,0.39,25.0,4.56,69.94,0.0,0.0,0.38
+context,mixed,812,127,15.64,32.28,24.78,40.83,3.07,2.01,4.64
+task_type,other,2872,185,6.44,14.05,9.77,19.8,0.89,0.6,1.33
+task_type,writing_creative,2162,36,1.67,22.22,11.72,38.09,0.19,0.07,0.48
+task_type,information_lookup,2050,78,3.8,26.92,18.34,37.68,0.81,0.5,1.31
+task_type,translation,843,27,3.2,14.81,5.92,32.48,1.1,0.58,2.08
+task_type,writing_professional,632,81,12.82,17.28,10.58,26.95,0.91,0.39,2.11
+task_type,coding,388,26,6.7,3.85,0.68,18.89,0.28,0.05,1.55
+task_type,academic_homework,365,8,2.19,0.0,0.0,32.44,0.0,0.0,1.06
+task_type,roleplay,269,17,6.32,29.41,13.28,53.13,0.79,0.22,2.85
+task_type,business_or_marketing,211,8,3.79,12.5,2.24,47.09,0.0,0.0,1.86
+task_type,advice_personal,130,42,32.31,59.52,44.49,72.96,45.45,35.46,55.83
+task_type,writing_personal,75,33,44.0,45.45,29.84,62.01,23.81,13.48,38.53

@@ -1,0 +1,179 @@
+{
+  "conversations": 10000,
+  "by_entity": {
+    "PHONE_NUMBER": {
+      "total_detections": 69504,
+      "conversations_with_any": 1018,
+      "pct_conversations": 10.18,
+      "pct_conversations_score_ge_0.5": 1.91,
+      "score_histogram": {
+        "0.4": 69023,
+        "0.7": 481
+      }
+    },
+    "CREDIT_CARD": {
+      "total_detections": 3314,
+      "conversations_with_any": 775,
+      "pct_conversations": 7.75,
+      "pct_conversations_score_ge_0.5": 7.75,
+      "score_histogram": {
+        "0.9": 3314
+      }
+    },
+    "CRYPTO": {
+      "total_detections": 1,
+      "conversations_with_any": 1,
+      "pct_conversations": 0.01,
+      "pct_conversations_score_ge_0.5": 0.01,
+      "score_histogram": {
+        "0.9": 1
+      }
+    },
+    "EMAIL_ADDRESS": {
+      "total_detections": 211,
+      "conversations_with_any": 63,
+      "pct_conversations": 0.63,
+      "pct_conversations_score_ge_0.5": 0.63,
+      "score_histogram": {
+        "0.9": 211
+      }
+    },
+    "IP_ADDRESS": {
+      "total_detections": 430,
+      "conversations_with_any": 43,
+      "pct_conversations": 0.43,
+      "pct_conversations_score_ge_0.5": 0.32,
+      "score_histogram": {
+        "0.1": 42,
+        "0.4": 1,
+        "0.6": 380,
+        "0.9": 7
+      }
+    },
+    "PERSON": {
+      "total_detections": 71119,
+      "conversations_with_any": 4168,
+      "pct_conversations": 41.68,
+      "pct_conversations_score_ge_0.5": 41.68,
+      "score_histogram": {
+        "0.8": 71119
+      }
+    },
+    "MEDICAL_LICENSE": {
+      "total_detections": 143,
+      "conversations_with_any": 60,
+      "pct_conversations": 0.6,
+      "pct_conversations_score_ge_0.5": 0.6,
+      "score_histogram": {
+        "0.9": 143
+      }
+    },
+    "US_BANK_NUMBER": {
+      "total_detections": 125220,
+      "conversations_with_any": 906,
+      "pct_conversations": 9.06,
+      "pct_conversations_score_ge_0.5": 0.0,
+      "score_histogram": {
+        "0.0": 123929,
+        "0.4": 1291
+      }
+    },
+    "US_DRIVER_LICENSE": {
+      "total_detections": 153316,
+      "conversations_with_any": 2268,
+      "pct_conversations": 22.68,
+      "pct_conversations_score_ge_0.5": 0.64,
+      "score_histogram": {
+        "0.0": 126169,
+        "0.3": 26824,
+        "0.4": 158,
+        "0.6": 165
+      }
+    },
+    "US_PASSPORT": {
+      "total_detections": 14394,
+      "conversations_with_any": 733,
+      "pct_conversations": 7.33,
+      "pct_conversations_score_ge_0.5": 0.0,
+      "score_histogram": {
+        "0.0": 13572,
+        "0.1": 1,
+        "0.4": 821
+      }
+    },
+    "US_SSN": {
+      "total_detections": 14283,
+      "conversations_with_any": 729,
+      "pct_conversations": 7.29,
+      "pct_conversations_score_ge_0.5": 0.01,
+      "score_histogram": {
+        "0.0": 14278,
+        "0.4": 3,
+        "0.8": 2
+      }
+    },
+    "US_ITIN": {
+      "total_detections": 1304,
+      "conversations_with_any": 305,
+      "pct_conversations": 3.05,
+      "pct_conversations_score_ge_0.5": 0.01,
+      "score_histogram": {
+        "0.3": 1303,
+        "0.6": 1
+      }
+    },
+    "UK_NHS": {
+      "total_detections": 4556,
+      "conversations_with_any": 628,
+      "pct_conversations": 6.28,
+      "pct_conversations_score_ge_0.5": 6.28,
+      "score_histogram": {
+        "0.9": 4556
+      }
+    },
+    "NRP": {
+      "total_detections": 4848,
+      "conversations_with_any": 1880,
+      "pct_conversations": 18.8,
+      "pct_conversations_score_ge_0.5": 18.8,
+      "score_histogram": {
+        "0.8": 4848
+      }
+    },
+    "LOCATION": {
+      "total_detections": 12995,
+      "conversations_with_any": 1844,
+      "pct_conversations": 18.44,
+      "pct_conversations_score_ge_0.5": 18.44,
+      "score_histogram": {
+        "0.8": 12995
+      }
+    },
+    "DATE_TIME": {
+      "total_detections": 99213,
+      "conversations_with_any": 4288,
+      "pct_conversations": 42.88,
+      "pct_conversations_score_ge_0.5": 42.83,
+      "score_histogram": {
+        "0.1": 185,
+        "0.2": 5,
+        "0.6": 2497,
+        "0.8": 95437,
+        "0.9": 1089
+      }
+    },
+    "URL": {
+      "total_detections": 133114,
+      "conversations_with_any": 2674,
+      "pct_conversations": 26.74,
+      "pct_conversations_score_ge_0.5": 26.74,
+      "score_histogram": {
+        "0.5": 99874,
+        "0.6": 31406,
+        "0.8": 806,
+        "0.9": 1028
+      }
+    }
+  },
+  "pct_with_any_detection": 75.74
+}

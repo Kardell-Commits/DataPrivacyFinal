@@ -1,0 +1,47 @@
+{
+  "set": "development (gold_set.jsonl, 55 items)",
+  "labeler": {
+    "codebook_version": "1.4",
+    "prompt_fingerprint": "53711eb205c4983c",
+    "model": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "git_tag": "labeler-frozen-v1.4"
+  },
+  "scoring": "micro-averaged over (category) pairs with subject = self, identifiers and sensitive topics",
+  "final": {
+    "tp": 82,
+    "fp": 11,
+    "fn": 10,
+    "precision": 0.882,
+    "recall": 0.891,
+    "f1": 0.886
+  },
+  "note": "Rescored from round-3 predictions after correcting dev gold g028 (sister's health -> family_detail, per codebook v1.3).",
+  "history": [
+    {
+      "round": 1,
+      "codebook": "1.0",
+      "prompt": "9923db3c",
+      "precision": 0.87,
+      "recall": 0.909,
+      "f1": 0.889
+    },
+    {
+      "round": 2,
+      "codebook": "1.3",
+      "prompt": "12f83cd6",
+      "precision": 0.918,
+      "recall": 0.857,
+      "f1": 0.886
+    },
+    {
+      "round": 3,
+      "codebook": "1.4",
+      "prompt": "53711eb2",
+      "precision": 0.871,
+      "recall": 0.89,
+      "f1": 0.88,
+      "before_g028_fix": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+/home/svf3ct/.conda/envs/presidio/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+presidio ok
+/home/svf3ct/.conda/envs/presidio/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/svf3ct/.conda/envs/presidio/lib/python3.11/site-packages/thinc/util.py:401: VisibleDeprecationWarning: This function is deprecated and will be removed in a future release. Use the cupy.from_dlpack() array constructor instead.
+  dlpack_tensor = xp_tensor.toDlpack()  # type: ignore
+[2026-12-05T16:35:22.534] error: *** JOB 23992488 ON udc-an37-13 CANCELLED AT 2026-12-05T16:35:22 DUE to SIGNAL Terminated ***
